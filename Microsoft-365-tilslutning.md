@@ -31,4 +31,14 @@ Opsætningsappen handler på den indloggede administrators vegne. Disse to tilla
 
 Den udpegede firmaadministrator modtager et loginlink til arbejdsområdet. Hvis navnet på organisationen, firmaadressen eller de viste tilladelser afviger fra bestillingen, kan du kontakte support@revisorai.dk før godkendelsen. Oplys firmaadressen og den viste besked. Dit personlige opsætningslink skal blive i mailen.
 
+## Hvis SharePoint-arkivet melder fejl eller en medarbejder venter på adgang
+
+Log ind som **firmaadministrator i RevisorAI**. Åbn derefter `/admin/arkiv` på firmaets egen adresse. Er firmaadressen fx `eksempelhus.revisorai.dk`, er arkivsiden `https://eksempelhus.revisorai.dk/admin/arkiv`.
+
+- **Oprettelsen er mislykket.** Læs statusbeskeden. Hvis den nævner manglende Microsoft-tilladelser, kan firmaets Microsoft 365-administrator godkende dem via **Godkend Microsoft-tilladelser til arkivet**. Vælg derefter **Prøv oprettelsen igen** på arkivsiden.
+- **Oprettelsen er stadig i gang.** Vælg **Kontrollér igen** for at få en ny status. Når arkivet er klart, kan du åbne firmaets fælles arbejdsmappe via **Arbejdsfiler i SharePoint** i venstremenuen.
+- **En medarbejder venter på at få eller miste adgang.** På arkivsiden viser **Afventende personlige adgangsændringer** antallet af ændringer, som RevisorAI endnu ikke har gennemført. Vælg **Kontrollér igen**. Når tallet er nul, er køen tom. Ved fratagelse af adgang skal firmaet også kontrollere eventuel adgang via særskilte delinger eller SharePoint-grupper.
+
+Hvis fejlen gentager sig, eller en adgangsændring bliver ved med at stå i kø, så skriv til support@revisorai.dk med firmaadressen, tidspunktet og statusbeskeden. Udelad personlige opsætningslinks og kundeoplysninger.
+
 [Tilbage til firmatilmeldingen](https://github.com/tobenski/RevisorAI-manual/wiki/Firmatilmelding) · [Microsoft om administratorsamtykke](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent) · [Microsoft om adgang til et SharePoint-websted](https://learn.microsoft.com/en-us/graph/api/site-post-permissions)
