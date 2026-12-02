@@ -13,6 +13,23 @@
 - [Kundeimport](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport) · Opret og opdatér kundekort.
 - [Opgaveimport](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaveimport) · Importér en enkelt opgavetype eller en blandet liste.
 
+## Opgavetyper
+
+- [Bogføring](https://github.com/tobenski/RevisorAI-manual/wiki/Bogfoering)
+- [Acontofakturering](https://github.com/tobenski/RevisorAI-manual/wiki/Acontofakturering)
+- [Moms](https://github.com/tobenski/RevisorAI-manual/wiki/Moms)
+- [Specialopgave](https://github.com/tobenski/RevisorAI-manual/wiki/Specialopgave)
+- [Gennemgang af bogført periode](https://github.com/tobenski/RevisorAI-manual/wiki/Bilagsgennemgang)
+- [Årsregnskab for selskab](https://github.com/tobenski/RevisorAI-manual/wiki/Selskabsregnskab)
+- [Årsregnskab for andelsboligforening](https://github.com/tobenski/RevisorAI-manual/wiki/Andelsboligregnskab)
+- [Årsregnskab for anden kunde](https://github.com/tobenski/RevisorAI-manual/wiki/AarsregnskabAndenKunde)
+- [Selvangivelse uden regnskabsopgave](https://github.com/tobenski/RevisorAI-manual/wiki/SelvangivelseUdenRegnskab)
+- [Selvangivelse med særskilt regnskabsopgave](https://github.com/tobenski/RevisorAI-manual/wiki/SelvangivelseMedRegnskab)
+- [Acontoskat](https://github.com/tobenski/RevisorAI-manual/wiki/Acontoskat)
+- [Engagementsforespørgsler](https://github.com/tobenski/RevisorAI-manual/wiki/Engagementsforespoergsler)
+- [Budgetudkast](https://github.com/tobenski/RevisorAI-manual/wiki/Budgetudkast)
+- [Forbrugsregnskab](https://github.com/tobenski/RevisorAI-manual/wiki/Forbrugsregnskab)
+
 ## Spørgsmål og fejlmeldinger
 
 Skriv til [support@revisorai.dk](mailto:support@revisorai.dk). Angiv funktionen, tidspunktet, hvad du forventede, og hvad der skete. Udelad kundenavne, personnumre, bilag og uredigerede skærmbilleder. Brug samme mailtråd, når du følger op.
