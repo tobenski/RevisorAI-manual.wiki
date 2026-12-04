@@ -32,7 +32,7 @@ Gem spørgsmål eller aftaler om dette års regnskab i **Note for denne periode*
 
 Åbne årsopgaver følger denne rækkefølge. En tidligere registrering af **Regnskab udarbejdet** vises under **Udkast** med sin oprindelige dato. **Arbejde startet** har sin egen dato. Har du tidligere registreret **Kunde orienteret**, står det i historikken. Markér **Mail til kunde**, når du kan bekræfte, at mailen er sendt. Ældre, afsluttede årsopgaver viser trinnene, som de hed ved lukningen.
 
-Har årsopgaven supplerende trin, vises de også i oversigten og under **Arbejdstrin**, før **Faktureret**. En teamledergodkendelse kan dokumenteres under **Eksterne godkendelser** på arbejdssiden.
+Har årsopgaven supplerende trin, vises de også i oversigten og under **Arbejdstrin**, før **Faktureret**. Hvis et kundetrin har samme navn som et fast trin, vises kundetrinnet med **(supplerende trin)**. Hvert trin har sin egen registrering. En teamledergodkendelse kan dokumenteres under **Eksterne godkendelser** på arbejdssiden.
 
 Vælg **Udført** i trinoversigten for at registrere dags dato. Hvis kunden fx skrev under i går, åbner du **Arbejdstrin**, vælger underskriftsdatoen og trykker **Markér udført**. På en åben opgave kan du rette en registrering med **Gem dato** eller **Genåbn trin**. **Ikke relevant** fravælger et trin for denne og kommende forekomster i serien. Senere års allerede udførte registreringer bevares. Brug **Gør relevant igen**, hvis et åbent års fravalg skal ændres. Fra et afsluttet år kan du vælge **Gør relevant fra næste periode** for et videreført fravalg.
 
