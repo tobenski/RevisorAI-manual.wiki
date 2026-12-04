@@ -18,19 +18,21 @@ Gem spørgsmål eller aftaler om dette års regnskab i **Note for denne periode*
 
 | Trin | Hvad bekræfter du? |
 | --- | --- |
-| Materiale modtaget | Du har modtaget materialet til årsregnskabet. |
-| Formalia gennemgået | Du har gennemgået de relevante formalia på kunden. |
-| Regnskab udarbejdet | Du har udarbejdet årets regnskab. |
-| Godkendt af teamleder | Teamlederen har givet sin godkendelse. |
-| Årsrapport underskrevet af kunden | Kunden har underskrevet den aktuelle rapport. |
-| Årsrapport indberettet | Årsrapporten er indberettet og accepteret. |
-| Oplysningsskema indberettet | Oplysningsskemaet er indberettet og accepteret. |
-| Momsefterangivelser afklaret | Årets eventuelle momsefterangivelser er afklaret. |
-| Udbytte afklaret | Beslutningen om udbytte og en eventuel udlodning er afklaret. |
-| Kunde orienteret | Du har givet kunden besked om regnskabet og de relevante betalinger. |
+| Materiale | Du har modtaget materialet til årsregnskabet. |
+| Formalia | Du har gennemgået de relevante formalia på kunden. |
+| Arbejde startet | Du er begyndt på arbejdet med regnskabet. Angiv den faktiske startdato. |
+| Udkast | Regnskabsudkastet er klar til gennemgang. |
+| Underskrevet | Kunden har underskrevet den aktuelle årsrapport. |
+| iXBRL | Årsrapporten er indberettet og accepteret. |
+| Selvangivelse | Selskabets oplysningsskema er indberettet og accepteret. |
+| Udbytte | Årets beslutning om udbytte og en eventuel udlodning er afklaret. |
+| Moms EA | Årets eventuelle momsefterangivelser er afklaret. |
+| Mail til kunde | Du har sendt mailen til kunden. |
 | Faktureret | Du har håndteret selskabets fakturering i IT-revisor. |
 
-Har årsopgaven supplerende trin, vises de også i oversigten og under **Arbejdstrin**, før **Faktureret**.
+Åbne årsopgaver følger denne rækkefølge. En tidligere registrering af **Regnskab udarbejdet** vises under **Udkast** med sin oprindelige dato. **Arbejde startet** har sin egen dato. Har du tidligere registreret **Kunde orienteret**, står det i historikken. Markér **Mail til kunde**, når du kan bekræfte, at mailen er sendt. Ældre, afsluttede årsopgaver viser trinnene, som de hed ved lukningen.
+
+Har årsopgaven supplerende trin, vises de også i oversigten og under **Arbejdstrin**, før **Faktureret**. En teamledergodkendelse kan dokumenteres under **Eksterne godkendelser** på arbejdssiden.
 
 Vælg **Udført** i trinoversigten for at registrere dags dato. Hvis kunden fx skrev under i går, åbner du **Arbejdstrin**, vælger underskriftsdatoen og trykker **Markér udført**. På en åben opgave kan du rette en registrering med **Gem dato** eller **Genåbn trin**. **Ikke relevant** fravælger et trin for denne og kommende forekomster i serien. Senere års allerede udførte registreringer bevares. Brug **Gør relevant igen**, hvis et åbent års fravalg skal ændres. Fra et afsluttet år kan du vælge **Gør relevant fra næste periode** for et videreført fravalg.
 
@@ -51,6 +53,6 @@ Kapacitetsplanen medregner også tidsestimatet for kommende regnskabsår, mens d
 
 ## Selskabets afslutning
 
-På arbejdssiden kan du registrere kundens underskrift på den konkrete årsrapport. Registrér iXBRL og skema 04.021 hver for sig med dato, udfald og kvittering. Et afvist forsøg genåbner indberetningspunktet. Under udbytte kan du dokumentere enten ingen udlodning eller afstemningen af besluttet udbytte. **Dan kundemail** samler de registrerede oplysninger i et udkast. Gennemgå teksten og dan et nyt udkast, hvis grundlaget ændres. Registrér **Kunde orienteret**, når beskeden er sendt.
+På arbejdssiden kan du registrere kundens underskrift på den konkrete årsrapport. Registrér iXBRL og skema 04.021 hver for sig med dato, udfald og kvittering. Et afvist forsøg genåbner indberetningspunktet. Under udbytte kan du dokumentere enten ingen udlodning eller afstemningen af besluttet udbytte. **Dan kundemail** samler de registrerede oplysninger i et udkast. Gennemgå teksten og dan et nyt udkast, hvis grundlaget ændres. Registrér **Mail til kunde**, når mailen er sendt.
 
 På arbejdssiden kan du også dokumentere fund med reference og version, rette resttid og foreslå en overdragelse. Modtageren tager stilling på **Min dag**. En ældre afslutningsrapport med status **Til godkendelse** kan færdigbehandles fra arbejdssiden. Ved nyt materiale til et afsluttet år kan du vælge **Opret opfølgningsopgave** på den afsluttede opgave.
