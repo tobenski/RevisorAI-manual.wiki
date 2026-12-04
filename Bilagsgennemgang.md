@@ -1,17 +1,30 @@
 # Gennemgang af bogført periode
 
-Åbn **Opgaver**, find kunden og perioden, og vælg blyanten **Rediger opgave**. Under **Stamdata** kan du se den opgaveansvarlige, tidligste start og intern frist. Fra **Min dag** kan du åbne selve opgaven og arbejde med dokumentation og leverancer.
+Brug opgaven, når en kunde bestiller en særskilt gennemgang af bogføring, der allerede er udført. En kunde kan fx bede jer gennemgå posteringerne fra 12. marts til 8. maj inden et bankmøde. Når gennemgangen indgår i kundens moms- eller årsopgave, kan du registrere den dér. Kundeaftalen **Bogfører selv** giver adgang til gennemgangen på disse opgaver.
 
-## Udvælg og kontrollér bilag
+## Opret en enkeltstående gennemgang
 
-Under **Bilagsudvælgelse** godkender du gennemgangens start, skæringsdato, kilde, omfang og væsentlighed. Registrér hvert udtaget bilag med postering, bilagsversion, årsag til udtagelsen, kontrol og resultat. En tilsluttet ChatGPT kan foreslå grænse og bilag. Medarbejderen vurderer forslagene på opgaven. En gemt kontrol kan genfindes efter en afbrydelse.
+Vælg **Opgaver → Opret opgave → Gennemgang af bogført periode**. Vælg kunde, opgaveansvarlig og forventet tidsforbrug. Angiv den første og sidste dato i bogføringen under **Periode fra** og **Periode til**. Datoerne kan gå på tværs af måneder og år. Hvis du lader **Tidligste startdato** stå tom, bruger opgaven første hverdag efter perioden. Vælg intern frist for arbejdet. Før der er registreret periodespecifikt arbejde, kan du rette datointervallet med **Ret opgaveperiode** under **Stamdata**.
 
-Under **Afstemninger for perioden** dokumenterer du bank, moms og løn med kontrolark og konklusion. Brug **Afventer** ved manglende materiale eller **Ingen løn** med begrundelse, hvis det gælder perioden. Ved ændret omfang skal de tre kontroller bekræftes igen. De gælder også, hvis der ikke blev udtaget bilag.
+Klik på opgavenavnet eller blyanten **Rediger opgave** i opgavelisten. Under **Stamdata** kan du se kunde, ansvarlig, periode, tidligste start, intern frist, forventet tidsforbrug, status og resttid. Den ansvarlige eller en teamleder kan rette intern frist og estimat med blyanterne. Skriv aftaler eller spørgsmål i **Note for denne periode**, og vælg **Gem note**.
 
-## Behandl rettelser og afslut
+## Registrér arbejdet
 
-Registrér fejlbeløb, om fejlen gentager sig og eventuelle momsvirkninger pr. rubrik. Et forslag er åbent, indtil rettelsen er **Bogført** med posteringsreference eller **Afvist** med begrundelse. Hvis bilaget mangler, bevarer du det som afventende. Under **Konteringsforslag og kladder** kan du følge forslag frem til den faktiske bogføring. Markér **Relevante kontroller og afstemninger gennemført**, når arbejdet er dokumenteret.
+| Trin | Hvornår bruger du det? |
+| --- | --- |
+| Materiale modtaget | Når du har fået materialet til gennemgangen. |
+| Gennemgang udført | Når du har gennemgået bogføringen for den aftalte periode. |
+| Konklusion afleveret | Når kunden har modtaget din konklusion. Markeringen registrerer afleveringen. |
+| Faktureret | Når du har håndteret faktureringen for gennemgangen. |
 
-På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+Vælg **Trinoversigt** på opgaven i listen. **Udført** gemmer dags dato ved det valgte trin. Vil du fx registrere, at konklusionen blev afleveret i går, åbner du **Arbejdstrin**, vælger gårsdagens **Udførelsesdato** og trykker **Markér udført**. På en åben opgave kan du rette en dato med **Gem dato** eller vælge **Genåbn trin**. Vælg **Ikke relevant**, når et trin udgår fra denne gennemgang. **Gør relevant igen** gendanner trinnet, mens opgaven er åben.
 
-Når arbejdstrin og fakturering er afklaret, udfylder du **Udført arbejde** og **Konklusion**. Gem rapporten eller send den til godkendelse, hvis opgaven kræver en anden godkender. **Godkend rapport og afslut** flytter opgaven til **Kunder → Historik → Afsluttede opgaver**. Hvis der efterfølgende kommer nyt materiale, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
+Når alle fire trin er udført eller sat til **Ikke relevant**, afsluttes opgaven automatisk. Resttiden bliver nul. Du kan genfinde den under **Kunder → Historik → Afsluttede opgaver**. Opgavens **Historik** viser registreringerne. En ny gennemgang skal oprettes særskilt med sin egen periode, note og arbejdstrin.
+
+## Dokumentér bilag, afstemninger og konklusion
+
+Vælg **Bilagsudvælgelse, afstemninger og konklusion** under **Arbejdstrin**, eller åbn arbejdssiden fra **Min dag**. Vil du gemme din konklusion på opgaven, skriver du den i **Konklusion** og vælger **Gem konklusion**. Brug derefter **Konklusion afleveret**, når kunden har fået den. Under **Bilagsudvælgelse** godkender du gennemgangens start, skæringsdato, kilde, omfang og væsentlighed. Registrér udtagne bilag med postering, bilagsversion, årsag til udtagelsen, kontrol og resultat. En tilsluttet ChatGPT kan foreslå grænse og bilag. Medarbejderen vurderer forslagene på opgaven.
+
+Under **Afstemninger for perioden** kan du dokumentere bank, moms og løn med kontrolark og konklusion. Brug **Afventer** ved manglende materiale eller **Ingen løn** med begrundelse, hvis det gælder perioden. Under **Konteringsforslag og kladder** kan du følge forslag frem til faktisk bogføring. Markér rettelsen **Bogført** med en posteringsreference eller **Afvist** med en begrundelse. Du vælger, hvilke arbejdspapirer og konklusioner gennemgangen kræver.
+
+Kommer der senere nyt materiale, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
