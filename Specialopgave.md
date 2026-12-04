@@ -6,6 +6,8 @@ Brug en specialopgave til en kundeydelse med egne arbejdstrin, fx kontrol af et 
 
 Under **Stamdata** ser du kundens nummer og navn, opgavenavn, opgaveansvarlig, tidligste startdato, intern frist, forventet tidsforbrug og status. Som opgaveansvarlig eller teamleder kan du bruge blyanten ved opgavenavn, intern frist eller forventet tidsforbrug til at rette værdien på en åben opgave. Skriv leverancen og eventuelle instruktioner i **Opgavebeskrivelse**, og vælg **Gem opgavebeskrivelse**.
 
+Status er **Ikke startet**, indtil arbejdet begynder, og **I gang**, mens det udføres. Kræver opgaven en anden godkender, vises **Til godkendelse**, indtil godkendelsen er registreret. Derefter vises **Afsluttet**. For opgaver uden særskilt godkendelse skifter status direkte fra **I gang** til **Afsluttet**. En tidligere registrering af modtaget materiale ændrer ikke specialopgavens status.
+
 Ved **Gentagelse** vælger du med blyanten mellem **Enkeltstående opgave** og et interval i dage, uger, måneder eller år. Vælg fx **Uger**, skriv **3**, og tryk **Gem gentagelse**. Den næste forekomst oprettes først, når den foregående er afsluttet. Datoerne følger den aftalte rytme, også hvis opgaven afsluttes sent. Hvis en ældre serie allerede har flere åbne forekomster, skal de alle være afsluttet. Vælger du **Enkeltstående opgave**, stopper fremtidige oprettelser.
 
 ## Arbejdstrin
