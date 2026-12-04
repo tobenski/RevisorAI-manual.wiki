@@ -1,15 +1,21 @@
 # Specialopgave
 
-Vælg denne type til en kundeydelse med egne arbejdstrin, fx kontrol af et tilskudsregnskab. Under **Opgaver → Opret opgave** vælger du kunden, eller du starter fra **Kunder → Aktive opgaver → Opret kundeopgave** med kunden udfyldt.
+Brug en specialopgave til en kundeydelse med egne arbejdstrin, fx kontrol af et tilskudsregnskab. Vælg **Opgaver → Opret opgave → Specialopgave**, eller start fra **Kunder → Aktive opgaver → Opret kundeopgave**. Åbn en eksisterende opgave ved at trykke på opgavenavnet eller blyanten i opgavelisten.
 
-## Tilrettelæg og udfør arbejdet
+## Stamdata og gentagelse
 
-1. Vælg **Specialopgave** eller brug en af firmaets fælles skabeloner. Angiv titel, ansvarlig, periode, tidligste start, tidsestimat og frist. Vælg gentagelse for en tilbagevendende opgave.
-2. Beskriv de konkrete leverancer som arbejdstrin. Skeln fx mellem »Kontrollér bilagslisten« og »Aflevér opgørelsen«. I **Arbejdstrin** kan du markere gennemførte trin, rette almindelige trins dato eller begrunde fravalg, hvor trinnet tillader det. På en serie kan åbne valgfrie trin tilpasses for én eller flere perioder.
-3. Åbn opgaven fra **Min dag**. Angiv status og hvem du afventer. Gem kontrolgrundlag under **Arbejdspapirer og fund**. Brug **Noter** til arbejdsbeskeder og **Historik** til at genfinde ændringer.
+Under **Stamdata** ser du kundens nummer og navn, opgavenavn, opgaveansvarlig, tidligste startdato, intern frist, forventet tidsforbrug og status. Som opgaveansvarlig eller teamleder kan du bruge blyanten ved opgavenavn, intern frist eller forventet tidsforbrug til at rette værdien på en åben opgave. Skriv leverancen og eventuelle instruktioner i **Opgavebeskrivelse**, og vælg **Gem opgavebeskrivelse**.
 
-## Aflevering
+Ved **Gentagelse** vælger du med blyanten mellem **Enkeltstående opgave** og et interval i dage, uger, måneder eller år. Vælg fx **Uger**, skriv **3**, og tryk **Gem gentagelse**. Den næste forekomst oprettes først, når den foregående er afsluttet. Datoerne følger den aftalte rytme, også hvis opgaven afsluttes sent. Hvis en ældre serie allerede har flere åbne forekomster, skal de alle være afsluttet. Vælger du **Enkeltstående opgave**, stopper fremtidige oprettelser.
 
-På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+## Arbejdstrin
 
-Når arbejdstrin og fakturering er afklaret, udfylder du **Udført arbejde** og **Konklusion**. Gem rapporten eller send den til godkendelse, hvis opgaven kræver en anden godkender. **Godkend rapport og afslut** flytter opgaven til **Kunder → Historik → Afsluttede opgaver**. Hvis der efterfølgende kommer nyt materiale, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
+En specialopgave har altid **Udført opgave** og **Tag stilling til fakturering**. Under **Arbejdstrin** kan du tilføje et navngivet trin og vælge, om det gælder denne forekomst eller også de kommende. Med **Flyt op** og **Flyt ned** kan du ændre rækkefølgen på både faste og egne trin. Næste forekomst overtager de tilbagevendende trin og deres rækkefølge.
+
+Vælg **Udført** ud for et trin i panelet eller direkte i opgavelistens **Trinoversigt**. Begge steder registreres dags dato. På **Tag stilling til fakturering** bekræfter ét tryk, at du har taget stilling. Der er intet beløb eller faktureringsresultat at udfylde. På egne trin kan du åbne **Ret trin**, fx for at rette udførelsesdatoen eller begrunde **Ikke relevant**, mens opgaven er åben.
+
+## Afslutning og historik
+
+Når det sidste åbne trin er udført, afsluttes opgaven automatisk, hvis medarbejderen har selvstændig kompetence, og de øvrige kontroller er opfyldt. Kræver opgaven en anden godkender, skifter den til **Til godkendelse**. Åbn **Gennemgå rapporten til godkendelse** under **Arbejdstrin**. Når den berettigede kollega vælger **Godkend rapport og afslut**, afsluttes forekomsten, og en eventuel efterfølger oprettes.
+
+Under **Historik** kan du se, hvem der ændrede opgaven og hvornår, herunder rettelser til stamdata, trinflytninger, udførelse og godkendelse. Her kan du også læse tidligere opgavenoter. En afsluttet forekomst kan genfindes under **Kunder → Historik**.
