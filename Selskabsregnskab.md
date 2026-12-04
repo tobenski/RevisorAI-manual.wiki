@@ -1,8 +1,40 @@
 # Årsregnskab for selskab
 
-Åbn **Opgaver**, find kunden og perioden, og vælg blyanten **Rediger opgave**. Under **Stamdata** kan du se den opgaveansvarlige, tidligste start og intern frist. Fra **Min dag** kan du åbne selve opgaven og arbejde med dokumentation og leverancer.
+Fra **Opgaver** åbner du selskabets årsopgave ved at vælge opgavenavnet eller blyanten **Rediger opgave**. Kontrollér kunden og regnskabsåret under **Stamdata**. I **Trinoversigt** på opgavelisten kan du registrere arbejdet direkte.
 
-På kunden angiver du balancedag, regnskabsaftale og erklæringstype. På den åbne opgave kan du under **Frister** angive regnskabsklasse og intern frist før den officielle frist. Den ansvarlige eller en leder kan rette en urørt aftaleperiode før de faglige registreringer. Ved revision eller udvidet gennemgang kan årsopgaven have en særskilt engagementsopgave.
+## Planlæg regnskabsåret
+
+På kundekortet vælger du balancedag, regnskabsaftale og erklæringstype. Ved revision eller udvidet gennemgang kan årsopgaven have en særskilt engagementsopgave.
+
+Under **Stamdata** ser du kunden, den opgaveansvarlige, frekvens, regnskabsår, balancedag, erklæringstype og regnskabsklasse. Her står også opgavens eventuelle beskrivelse, tidligste start, officiel frist, intern frist, forventet tidsforbrug, status og resterende tid.
+
+Den ansvarlige eller en teamleder kan bruge blyanterne til at ændre den officielle frist, den interne frist og tidsestimatet. På en årsaftale åbner blyanten ved frekvensen kundens **Opgaveaftaler**. På opgaven kan du rette regnskabsklassen og angive den interne frist i kalenderdage før den officielle frist. Den afstand bruges igen ved næste år. Er regnskabsåret forkert, kan du rette perioden på en urørt aftaleopgave.
+
+Gem spørgsmål eller aftaler om dette års regnskab i **Note for denne periode**. Brug **Fast note til kommende perioder** til oplysninger, der skal følge med, fx »Indhent lagerlisten hos økonomichefen«. Vælg **Gem noter**.
+
+## Registrér og afslut årets arbejde
+
+| Trin | Hvad bekræfter du? |
+| --- | --- |
+| Materiale modtaget | Du har modtaget materialet til årsregnskabet. |
+| Formalia gennemgået | Du har gennemgået de relevante formalia på kunden. |
+| Regnskab udarbejdet | Du har udarbejdet årets regnskab. |
+| Godkendt af teamleder | Teamlederen har givet sin godkendelse. |
+| Årsrapport underskrevet af kunden | Kunden har underskrevet den aktuelle rapport. |
+| Årsrapport indberettet | Årsrapporten er indberettet og accepteret. |
+| Oplysningsskema indberettet | Oplysningsskemaet er indberettet og accepteret. |
+| Momsefterangivelser afklaret | Årets eventuelle momsefterangivelser er afklaret. |
+| Udbytte afklaret | Beslutningen om udbytte og en eventuel udlodning er afklaret. |
+| Kunde orienteret | Du har givet kunden besked om regnskabet og de relevante betalinger. |
+| Faktureret | Faktureringen er håndteret i firmaets faktureringssystem. |
+
+Har årsopgaven supplerende trin, vises de også i oversigten og under **Arbejdstrin**, før **Faktureret**.
+
+Vælg **Udført** i trinoversigten for at registrere dags dato. Hvis kunden fx skrev under i går, åbner du **Arbejdstrin**, vælger underskriftsdatoen og trykker **Markér udført**. På en åben opgave kan du rette en registrering med **Gem dato** eller **Genåbn trin**. **Ikke relevant** fravælger et trin for denne og kommende forekomster i serien. Senere års allerede udførte registreringer bevares. Brug **Gør relevant igen**, hvis et åbent års fravalg skal ændres. Fra et afsluttet år kan du vælge **Gør relevant fra næste periode** for et videreført fravalg.
+
+Markeringerne bekræfter udført arbejde. Selve indberetningen, faktureringen og afsendelsen til kunden sker i de aftalte systemer. Fra **Min dag** kan du åbne arbejdssiden og knytte arbejdspapirer, underskrift eller kvitteringer til årets opgave.
+
+Når alle trin er udført eller sat til **Ikke relevant**, vælger du **Luk opgave** i trinoversigten eller under **Arbejdstrin**. Frem til det klik er regnskabet åbent. Lukningen sætter resttiden til nul. På en løbende årsaftale oprettes næste regnskabsår efter lukningen. En enkeltstående opgave slutter her. Du finder året under **Kunder → Historik → Afsluttede opgaver**, og på opgavens **Historik** kan du se ændringer og registreringer.
 
 ## Årets arbejdspapirer og godkendelser
 
@@ -10,13 +42,11 @@ På kunden angiver du balancedag, regnskabsaftale og erklæringstype. På den å
 
 1. Registrér balancedag og versionsbundne specifikationer under **Årsafstemninger**. Afstem primo og ultimo pr. konto, forklar differencer, og dokumentér væsentlige udsving. Ved periodisering, anlæg og afgang kan du dokumentere beregninger og følge kladder frem til bogføringen.
 2. Under **Kontotilknytning** gennemgår du forslag til IT-revisor-konti. Kontrollér fordelingen, frigiv **Saldobalance til IT-revisor**, hent CSV-filen og indlæs den uden automatisk moms. Ændringer i afstemningerne kræver en ny kontrol og eksport.
-3. Under **Årets skatteark** vælger du en arkiveret skabelon eller sidste års afsluttede Excel-version. Gennemgå primo, årets reguleringer og kontrolbeløb, genberegn i Excel, arkivér og kontrollér den endelige version. Hvis ChatGPT har foreslået reguleringer, registrerer du din egen vurdering. 
+3. Under **Årets skatteark** vælger du en arkiveret skabelon eller sidste års afsluttede Excel-version. Gennemgå primo, årets reguleringer og kontrolbeløb, genberegn i Excel, arkivér og kontrollér den endelige version. Hvis ChatGPT har foreslået reguleringer, registrerer du din egen vurdering.
 4. Under **Eksterne godkendelser** registrerer du teamlederens og kundens faktiske godkendelser med person, dato, dokument og version. Hvis opgaven har en tilknyttet bankforespørgsel, åbner du den fra årsopgaven og følger svarene pr. bank.
 
 ## Selskabets afslutning
 
-Registrér kundens underskrift på den konkrete årsrapport. Registrér iXBRL og skema 04.021 hver for sig med dato, udfald og kvittering. Et afvist forsøg genåbner punktet. Afklar momsefterangivelser og dokumentér enten ingen udlodning eller afstemningen af besluttet udbytte. **Dan kundemail** samler de registrerede oplysninger. Gennemgå teksten og dan et nyt udkast, hvis grundlaget ændres. Registrér **Slutfakturakladde oprettet i IT-Revisor** før afslutning. Ved afslutning af en løbende årsaftale oprettes næste regnskabsår.
+På arbejdssiden kan du registrere kundens underskrift på den konkrete årsrapport. Registrér iXBRL og skema 04.021 hver for sig med dato, udfald og kvittering. Et afvist forsøg genåbner indberetningspunktet. Under udbytte kan du dokumentere enten ingen udlodning eller afstemningen af besluttet udbytte. **Dan kundemail** samler de registrerede oplysninger i et udkast. Gennemgå teksten og dan et nyt udkast, hvis grundlaget ændres. Registrér **Kunde orienteret**, når beskeden er sendt.
 
-På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
-
-Når arbejdstrin og fakturering er afklaret, udfylder du **Udført arbejde** og **Konklusion**. Gem rapporten eller send den til godkendelse, hvis opgaven kræver en anden godkender. **Godkend rapport og afslut** flytter opgaven til **Kunder → Historik → Afsluttede opgaver**. Hvis der efterfølgende kommer nyt materiale, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
+På arbejdssiden kan du også dokumentere fund med reference og version, rette resttid og foreslå en overdragelse. Modtageren tager stilling på **Min dag**. En ældre afslutningsrapport med status **Til godkendelse** kan færdigbehandles fra arbejdssiden. Ved nyt materiale til et afsluttet år kan du vælge **Opret opfølgningsopgave** på den afsluttede opgave.
