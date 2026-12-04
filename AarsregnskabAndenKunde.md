@@ -1,6 +1,25 @@
 # Årsregnskab for anden kunde
 
-Åbn **Opgaver**, find kunden og perioden, og vælg blyanten **Rediger opgave**. Under **Stamdata** kan du se den opgaveansvarlige, tidligste start og intern frist. Fra **Min dag** kan du åbne selve opgaven og arbejde med dokumentation og leverancer.
+Åbn **Opgaver** og klik på opgavens navn eller blyanten **Rediger opgave**. I **Stamdata** ser du kunde, opgaveansvarlig, regnskabsår, balancedag, tidligste start og frister. Brug blyanten ved **Intern frist** eller **Forventet tidsforbrug** for at rette værdien. Ved et tilbagevendende regnskab videreføres en rettet intern frist som antal kalenderdage efter periodeslut. Den officielle frist bekræftes for det enkelte år.
+
+**Note for denne periode** bliver på årets opgave. Skriv tilbagevendende instrukser i **Fast note til kommende perioder** og vælg **Gem noter**. **Historik** viser registreringerne og ændringerne.
+
+## Arbejdstrin og lukning
+
+1. Materiale
+2. Formalia
+3. Arbejde startet
+4. Udkast
+5. Underskrevet
+6. Moms EA
+7. Mail til kunde
+8. Faktureret
+
+Som opgaveansvarlig eller teamleder kan du vælge **Udført** i opgavelistens **Trinoversigt**. Det registrerer dags dato. Under **Arbejdstrin** kan du vælge en anden udførelsesdato til og med i dag, rette datoen, genåbne et trin eller vælge **Ikke relevant**. Et fast fravalg gælder også i senere åbne år i samme serie. En allerede registreret udførelse i et senere år bevares. Kundens supplerende trin vises før **Faktureret**.
+
+Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave** i trinoversigten eller panelet. Først da oprettes næste regnskabsår, hvis der er aftalt gentagelse. Det nye år får den faste note, de tilbagevendende fravalg og det forventede tidsforbrug. Årets udførelsesdatoer bliver på den afsluttede opgave under **Kunder → Historik → Afsluttede opgaver**. Kapacitetsplanen medregner forventede kommende år.
+
+På arbejdssiden fra **Min dag** kan du dokumentere arbejdet undervejs. Et regnskab, der allerede lå **Til godkendelse** ved overgangen til arbejdstrinene, kan stadig færdigbehandles med den eksisterende rapport og godkender.
 
 Brug typen til årsregnskabet for fx en personlig virksomhed. Kontrollér kundens regnskabsaftale og balancedag, og at opgaven dækker det ønskede regnskabsår. En eventuel personlig selvangivelse har sin egen opgave. Hvis der er aftalt særskilt regnskab, skal klasse A-regnskabet være afsluttet, før personens indberetning registreres.
 
@@ -19,4 +38,4 @@ Dokumentér den leverede regnskabsversion. Hvis skattearket er uden relevans for
 
 På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
 
-Når arbejdstrin og fakturering er afklaret, udfylder du **Udført arbejde** og **Konklusion**. Gem rapporten eller send den til godkendelse, hvis opgaven kræver en anden godkender. **Godkend rapport og afslut** flytter opgaven til **Kunder → Historik → Afsluttede opgaver**. Hvis der efterfølgende kommer nyt materiale, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
+Kommer der nyt materiale efter lukning, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
