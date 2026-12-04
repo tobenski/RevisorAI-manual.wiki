@@ -26,13 +26,13 @@ Gem spørgsmål eller aftaler om dette års regnskab i **Note for denne periode*
 | Momsefterangivelser afklaret | Årets eventuelle momsefterangivelser er afklaret. |
 | Udbytte afklaret | Beslutningen om udbytte og en eventuel udlodning er afklaret. |
 | Kunde orienteret | Du har givet kunden besked om regnskabet og de relevante betalinger. |
-| Faktureret | Faktureringen er håndteret i firmaets faktureringssystem. |
+| Faktureret | Du har håndteret selskabets fakturering i IT-revisor. |
 
 Har årsopgaven supplerende trin, vises de også i oversigten og under **Arbejdstrin**, før **Faktureret**.
 
 Vælg **Udført** i trinoversigten for at registrere dags dato. Hvis kunden fx skrev under i går, åbner du **Arbejdstrin**, vælger underskriftsdatoen og trykker **Markér udført**. På en åben opgave kan du rette en registrering med **Gem dato** eller **Genåbn trin**. **Ikke relevant** fravælger et trin for denne og kommende forekomster i serien. Senere års allerede udførte registreringer bevares. Brug **Gør relevant igen**, hvis et åbent års fravalg skal ændres. Fra et afsluttet år kan du vælge **Gør relevant fra næste periode** for et videreført fravalg.
 
-Markeringerne bekræfter udført arbejde. Selve indberetningen, faktureringen og afsendelsen til kunden sker i de aftalte systemer. Fra **Min dag** kan du åbne arbejdssiden og knytte arbejdspapirer, underskrift eller kvitteringer til årets opgave.
+Markeringerne bekræfter udført arbejde. Selve indberetningen, faktureringen og afsendelsen til kunden sker i de aftalte systemer. En eventuel fakturakladde oprettes i IT-revisor. På ældre opgaver bevares registreringen af kladden. Når faktureringen er håndteret, markeres **Faktureret** særskilt. Fra **Min dag** kan du åbne arbejdssiden og knytte arbejdspapirer, underskrift eller kvitteringer til årets opgave.
 
 Når alle trin er udført eller sat til **Ikke relevant**, vælger du **Luk opgave** i trinoversigten eller under **Arbejdstrin**. Frem til det klik er regnskabet åbent. Lukningen sætter resttiden til nul. På en løbende årsaftale oprettes næste regnskabsår efter lukningen. En enkeltstående opgave slutter her. Du finder året under **Kunder → Historik → Afsluttede opgaver**, og på opgavens **Historik** kan du se ændringer og registreringer.
 
