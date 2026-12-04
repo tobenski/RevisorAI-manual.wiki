@@ -1,19 +1,44 @@
 # Moms
 
-Åbn **Opgaver**, find kunden og perioden, og vælg blyanten **Rediger opgave**. Under **Stamdata** kan du se den opgaveansvarlige, tidligste start og intern frist. Fra **Min dag** kan du åbne selve opgaven og arbejde med dokumentation og leverancer.
+Åbn **Opgaver** og klik på momsopgavens navn eller blyanten **Rediger opgave**. Begge åbner **Stamdata** for den valgte kunde og momsperiode. Du kan også registrere et udført trin direkte i opgavelistens **Trinoversigt**.
 
-## Fra materiale til kundeleverance
+## Planlæg momsperioden
 
-1. Kontrollér kundens momsperiode under **Stamdata → Opgaveaftaler**. På opgaven kan du rette en urørt aftaleperiode og vælge intern frist som antal kalenderdage før officiel frist. På en tilbagevendende momsopgave danner afslutning næste periode.
-2. Under **Momsafstemning og kundeleverance** angiver du arbejdsdeling, skæringsdato og godkendt væsentlighed. Brug **Registrér materiale (B)** med dato og reference. Brug **SELV**, når kunden både bogfører og indberetter. En kommentar med opfølgning vises på **Min dag**, indtil du registrerer resultatet.
-3. Registrér de berørte perioder med frister og kilder. Afstem rubrikker og saldo mod bogføringen og de faktiske kvitteringer. Forklar væsentlige afvigelser pr. konto og rubrik. En modgående difference i en anden rubrik skal også forklares. Ved en efterangivelse registrerer du den nye kvittering og bogføringsdatoen for reguleringen.
-4. Når kontrollerne er på plads, vælg **Registrér afstemt balance (A)** med den konkrete balanceversion. Ændrer tallene sig, skal du afstemme igen. Ved aftalen **Bogfører selv** kan opgaven også have gennemgang af bogføringen.
-5. Vælg **Klargør kundebesked**, kontrollér betalingsoplysninger, sammenligningstal og bilag, send ad den aftalte kanal og vælg **Registrér afsendelse**. **M** vises, når firmaets indberetning og afsendelse er registreret. Når kunden indberetter efter firmaets opgørelse, vises **Tal overdraget til kunden**.
+På **Stamdata** ser du kundenummer og navn, opgaveansvarlig, frekvens, periode, tidligste start, intern og officiel frist, forventet tidsforbrug, status og resttid. For en opgave fra kundeaftalen åbner blyanten ved **Frekvens** feltet **Momsperiode** på kundekortet. På en manuel serie fremgår den gentagelse, der er valgt ved oprettelsen.
 
-## Rettelser efter afslutning
+Den opgaveansvarlige eller en teamleder kan bruge blyanten ved **Forventet tidsforbrug** til at rette timer og minutter. Brug blyanten ved **Intern frist** til at vælge firmaets arbejdsfrist. Den officielle momsfrist vises særskilt. Når du kender den officielle frist, kan du også udfylde **Kalenderdage før officiel frist** og vælge **Gem afstand til officiel frist**. På en momsaftale følger kommende perioder den gemte afstand til den officielle frist. På en manuel serie videreføres afstanden fra periodeslutningen, eller fra startdatoen hvis periodeslutningen mangler. Den interne frist kan tidligst ligge på den nye startdato.
 
-Åbn den afsluttede periode og vælg **Opret opfølgning**. Med **Hent oprindelig momsafstemning** får du den dokumenterede afstemning som udgangspunkt. Registrér ændringer og nye kvitteringer her.
+## Registrér arbejdet
 
-På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+| Trin | Hvornår vælger du Udført? |
+| --- | --- |
+| Materiale modtaget | Når du har modtaget materialet for momsperioden. |
+| Moms afstemt | Når du har afstemt periodens moms. |
+| Moms indberettet / tal overdraget | Når firmaet har indberettet, eller du har overdraget tallene til kunden, som selv indberetter. |
+| Faktureret | Når periodens fakturering er håndteret. |
 
-Når arbejdstrin og fakturering er afklaret, udfylder du **Udført arbejde** og **Konklusion**. Gem rapporten eller send den til godkendelse, hvis opgaven kræver en anden godkender. **Godkend rapport og afslut** flytter opgaven til **Kunder → Historik → Afsluttede opgaver**. Hvis der efterfølgende kommer nyt materiale, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
+Vælg **Udført** under det ønskede trin i **Trinoversigt**. Knappen erstattes af dags dato. Markeringen dokumenterer en handling, du allerede har udført. Selve indberetningen sker i indberetningssystemet, og fakturakladden oprettes i firmaets faktureringssystem.
+
+Har du fx afstemt momsen i går, åbner du **Arbejdstrin**, vælger gårsdagens **Udførelsesdato** ved **Moms afstemt** og trykker **Markér udført**. På en åben periode kan du vælge **Gem dato** ved en rettelse eller **Genåbn trin**. Kundegodkendelsen og tidligste start skal være på plads, før du kan færdigmarkere arbejdet.
+
+Vælg **Ikke relevant** på fanen **Arbejdstrin**, når et trin skal udgå fra denne og kommende perioder. En allerede registreret udførelse på en senere periode bevares. På en åben periode kan du vælge **Gør relevant igen**. Fra en afsluttet periode kan du vælge **Gør relevant fra næste periode** for et fast fravalg.
+
+## Noter, afslutning og næste periode
+
+På **Stamdata** bruger du **Note for denne periode** til fx »Mangler kvitteringen for september«. Skriv en tilbagevendende aftale under **Fast note til kommende perioder**, fx »Send opgørelsen til økonomichefen«. Vælg **Gem noter**. Fast note følger serien, mens periodens egen note bliver på forekomsten.
+
+Når alle fire trin er udført eller sat til **Ikke relevant**, afsluttes perioden automatisk, og resttiden bliver nul. Du kan genfinde den under **Kunder → Historik**. Opgavens fane **Historik** viser registreringerne og medarbejderen bag dem.
+
+Den næste tilbagevendende momsopgave oprettes ved afslutning af den foregående. En åben periode spærrer også efter den næste periodes tidligste start. **Overblik → Kapacitetsplan** medregner forventet tidsforbrug for de kommende momsperioder, før de er oprettet.
+
+Hvis alle fire trin er fast fravalgt, afsluttes den første efterfølgende periode også automatisk. Derefter sættes serien på pause. Vælg **Gør relevant fra næste periode** ved et trin for at genoptage serien.
+
+## Afstemning, kvitteringer og kundebesked
+
+På arbejdssiden fra **Min dag** kan du dokumentere grundlaget under **Momsafstemning og kundeleverance**. Vælg arbejdsdeling, skæringsdato og væsentlighedsgrænse. **SELV** bruges, når kunden både bogfører og indberetter. Vælg selv **Ikke relevant** på de trin, der udgår ifølge aftalen. En aftalt opfølgning på en kommentar vises på **Min dag**, indtil du registrerer resultatet.
+
+Her kan du bl.a. angive modtagelsesdato og reference, sammenholde rubrikker og bogførte saldi med faktiske kvitteringer og knytte den afstemte balanceversion til perioden. Brug **Klargør kundebesked**, kontrollér betalingsoplysninger og bilag, send beskeden via den aftalte kanal og vælg **Registrér afsendelse**. Ved efterangivelser kan du dokumentere den nye kvittering og reguleringens bogføringsdato.
+
+På ældre opgaver finder du de oprindelige noter og registreringer i **Historik**. Arbejdstrinene kan vise datoer fra den tidligere momsafstemning. Fra første ændring i den nye tjekliste registrerer du selv de efterfølgende trin. Hvis alle fire trin allerede var dokumenteret på en åben periode, kan du vælge **Afslut periode**.
+
+Har en ældre opgave allerede status **Til godkendelse**, kan den eksisterende rapport færdigbehandles på arbejdssiden. Ved nyt materiale til en afsluttet momsperiode kan du vælge **Opret opfølgningsopgave** og **Hent oprindelig momsafstemning** for at dokumentere rettelsen.
