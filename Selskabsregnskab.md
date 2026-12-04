@@ -34,7 +34,9 @@ Vælg **Udført** i trinoversigten for at registrere dags dato. Hvis kunden fx s
 
 Markeringerne bekræfter udført arbejde. Selve indberetningen, faktureringen og afsendelsen til kunden sker i de aftalte systemer. En eventuel fakturakladde oprettes i IT-revisor. På ældre opgaver bevares registreringen af kladden. Når faktureringen er håndteret, markeres **Faktureret** særskilt. Fra **Min dag** kan du åbne arbejdssiden og knytte arbejdspapirer, underskrift eller kvitteringer til årets opgave.
 
-Når alle trin er udført eller sat til **Ikke relevant**, vælger du **Luk opgave** i trinoversigten eller under **Arbejdstrin**. Frem til det klik er regnskabet åbent. Lukningen sætter resttiden til nul. På en løbende årsaftale oprettes næste regnskabsår efter lukningen. En enkeltstående opgave slutter her. Du finder året under **Kunder → Historik → Afsluttede opgaver**, og på opgavens **Historik** kan du se ændringer og registreringer.
+Når alle trin er udført eller sat til **Ikke relevant**, vises status **Klar til lukning**. Regnskabet er stadig åbent. Vælg **Luk opgave** i trinoversigten eller under **Arbejdstrin**. Lukningen sætter resttiden til nul. På en løbende årsaftale oprettes næste regnskabsår efter lukningen. En enkeltstående opgave slutter her. Du finder året under **Kunder → Historik → Afsluttede opgaver**, og på opgavens **Historik** kan du se ændringer og registreringer.
+
+Kapacitetsplanen medregner også tidsestimatet for kommende regnskabsår, mens den aktuelle opgave er åben. Hvis alle kommende trin er fravalgt, afsættes der ingen tid til de år.
 
 ## Årets arbejdspapirer og godkendelser
 
