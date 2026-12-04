@@ -23,7 +23,7 @@ Når alle fire trin er udført eller sat til **Ikke relevant**, afsluttes opgave
 
 ## Dokumentér bilag, afstemninger og konklusion
 
-Vælg **Bilagsudvælgelse, afstemninger og konklusion** under **Arbejdstrin**, eller åbn arbejdssiden fra **Min dag**. Vil du gemme din konklusion på opgaven, skriver du den i **Konklusion** og vælger **Gem konklusion**. Brug derefter **Konklusion afleveret**, når kunden har fået den. Under **Bilagsudvælgelse** godkender du gennemgangens start, skæringsdato, kilde, omfang og væsentlighed. Registrér udtagne bilag med postering, bilagsversion, årsag til udtagelsen, kontrol og resultat. En tilsluttet ChatGPT kan foreslå grænse og bilag. Medarbejderen vurderer forslagene på opgaven.
+Åbn gennemgangen fra **Min dag** for at dokumentere dit arbejde. Vil du gemme din konklusion på opgaven, skriver du den i **Konklusion** og vælger **Gem konklusion**. Brug derefter **Konklusion afleveret**, når kunden har fået den. Under **Bilagsudvælgelse** godkender du gennemgangens start, skæringsdato, kilde, omfang og væsentlighed. Registrér udtagne bilag med postering, bilagsversion, årsag til udtagelsen, kontrol og resultat. En tilsluttet ChatGPT kan foreslå grænse og bilag. Medarbejderen vurderer forslagene på opgaven.
 
 Under **Afstemninger for perioden** kan du dokumentere bank, moms og løn med kontrolark og konklusion. Brug **Afventer** ved manglende materiale eller **Ingen løn** med begrundelse, hvis det gælder perioden. Under **Konteringsforslag og kladder** kan du følge forslag frem til faktisk bogføring. Markér rettelsen **Bogført** med en posteringsreference eller **Afvist** med en begrundelse. Du vælger, hvilke arbejdspapirer og konklusioner gennemgangen kræver.
 
