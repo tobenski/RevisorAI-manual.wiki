@@ -14,6 +14,8 @@ Ved **Gentagelse** vælger du med blyanten mellem **Enkeltstående opgave** og e
 
 En specialopgave har altid **Udført opgave** og **Tag stilling til fakturering**. Under **Arbejdstrin** kan du tilføje et navngivet trin og vælge, om det gælder denne forekomst eller også de kommende. Med **Flyt op** og **Flyt ned** kan du ændre rækkefølgen på både faste og egne trin. Næste forekomst overtager de tilbagevendende trin og deres rækkefølge.
 
+Som opgaveansvarlig eller teamleder kan du åbne **Trinoversigt** på opgavens række i **Opgaver** og vælge **Start opgave**, når status er **Ikke startet**. Rækken viser straks **I gang**, og starten registreres i **Historik**. Alle trin er stadig åbne, og den resterende tid er den samme. Du kan også vælge **Udført** direkte, når du har afsluttet det første trin.
+
 Vælg **Udført** ud for et trin i panelet eller direkte i opgavelistens **Trinoversigt**. Begge steder registreres dags dato. På **Tag stilling til fakturering** bekræfter ét tryk, at du har taget stilling. Der er intet beløb eller faktureringsresultat at udfylde. På egne trin kan du åbne **Ret trin**, fx for at rette udførelsesdatoen eller begrunde **Ikke relevant**, mens opgaven er åben.
 
 ## Afslutning og historik
