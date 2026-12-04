@@ -2,6 +2,8 @@
 
 Fra **Opgaver** åbner du selskabets årsopgave ved at vælge opgavenavnet eller blyanten **Rediger opgave**. Kontrollér kunden og regnskabsåret under **Stamdata**. I **Trinoversigt** på opgavelisten kan du registrere arbejdet direkte.
 
+På **Opgaver** kan du filtrere på **Status → Klar til lukning**. Vælg **Årsregnskab for selskab** under **Opgavetype** og tryk **Vis opgaver** for også at kunne filtrere på de trin, som de åbne årsopgaver er nået til.
+
 ## Planlæg regnskabsåret
 
 På kundekortet vælger du balancedag, regnskabsaftale og erklæringstype. Ved revision eller udvidet gennemgang kan årsopgaven have en særskilt engagementsopgave.
