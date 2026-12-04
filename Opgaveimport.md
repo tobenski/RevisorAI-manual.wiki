@@ -10,6 +10,7 @@ Gem arket som **CSV UTF-8** med kolonneoverskrifter og komma eller semikolon som
 | --- | --- |
 | Momsliste for ét kvartal | Tilknyt kolonnen med kundenummer. Vælg *Moms* som fælles opgavetype, og skriv fx *3. kvartal 2026* som fælles periode. |
 | Flere momsperioder | Vælg *Moms* som fælles opgavetype. Tilknyt kolonnerne med kundenummer og periode. |
+| Gennemgang af bogført periode | Vælg *Gennemgang af bogført periode* som fælles type eller under **Match opgavetyper**. Tilknyt **Periodestart** og **Periodeslutning**, fx `2026-03-12` og `2026-05-08`. Du kan også angive intervallet som **Periode**, fx `12.03.2026 – 08.05.2026`. Gennemgangen er enkeltstående. |
 | Flere opgavetyper | Tilknyt opgavetype, kundenummer og periode til hver sin kolonne. Under **Match opgavetyper** vælger du én gang for hver betegnelse, fx *Selskabsregn.* → *Årsregnskab for selskab*. Tallet ud for betegnelsen viser, hvor mange rækker valget gælder. |
 
 Lad ekstra kolonner stå på **Bruges ikke**. En fast værdi gælder hele listen. Hvis du knytter det samme felt til en kolonne, bruges værdien fra kolonnen på hver række.
