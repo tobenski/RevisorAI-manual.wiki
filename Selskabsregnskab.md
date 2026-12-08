@@ -10,7 +10,7 @@ På kundekortet vælger du balancedag, regnskabsaftale og erklæringstype. Ved r
 
 Under **Stamdata** ser du kunden, den opgaveansvarlige, frekvens, regnskabsår, balancedag, erklæringstype og regnskabsklasse. Her står også opgavens eventuelle beskrivelse, tidligste start, officiel frist, intern frist, forventet tidsforbrug, status og resterende tid.
 
-Den ansvarlige eller en teamleder kan bruge blyanterne til at ændre den officielle frist, den interne frist og tidsestimatet. På en årsaftale åbner blyanten ved frekvensen kundens **Opgaveaftaler**. På opgaven kan du rette regnskabsklassen og angive den interne frist i kalenderdage før den officielle frist. Den afstand bruges igen ved næste år. Er regnskabsåret forkert, kan du rette perioden på en urørt aftaleopgave.
+Den ansvarlige eller en teamleder kan bruge blyanterne til at ændre den officielle frist, den interne frist og tidsestimatet. På en årsaftale åbner blyanten ved frekvensen kundens **Opgaveaftaler**. På opgaven kan du rette regnskabsklassen og angive den interne frist i kalenderdage før den officielle frist. Den afstand bruges igen ved næste år. Ved balancedag 31. marts 2027 vises **Regnskabsår** som **2026/2027**. Ved balancedag 31. december 2027 vises **2027**. På en urørt aftaleopgave kan du vælge blyanten **Ret regnskabsår** ud for feltet, angive **Slutår** og vælge **Gem regnskabsår**. Vælg fx 2027 for året 2026/2027. Balancedagen og de beregnede frister flyttes til det valgte år. Har du tidligere rettet en frist manuelt, så kontrollér den igen efter flytningen.
 
 Gem spørgsmål eller aftaler om dette års regnskab i **Note for denne periode**. Brug **Fast note til kommende perioder** til oplysninger, der skal følge med, fx »Indhent lagerlisten hos økonomichefen«. Vælg **Gem noter**.
 
