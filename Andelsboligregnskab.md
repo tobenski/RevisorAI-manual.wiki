@@ -2,6 +2,8 @@
 
 Åbn **Opgaver** og klik på opgavens navn eller blyanten **Rediger opgave**. I **Stamdata** ser du kunde, opgaveansvarlig, regnskabsår, balancedag, tidligste start og frister. Brug blyanten ved **Intern frist** eller **Forventet tidsforbrug** for at rette værdien. Ved et tilbagevendende regnskab videreføres en rettet intern frist som antal kalenderdage efter periodeslut. Den officielle frist bekræftes for det enkelte år.
 
+Ved balancedag 31. marts 2027 viser **Regnskabsår** **2026/2027**. Ved balancedag 31. december 2027 vises **2027**. På en urørt aftaleopgave kan den opgaveansvarlige eller en teamleder vælge blyanten ved **Regnskabsår** under **Stamdata**. Angiv **Slutår**, fx 2027, og vælg **Gem regnskabsår**. Kontrollér den nye balancedag og eventuelle manuelt rettede frister. Tilknyttede opgaver som budgetudkast og forbrugsregnskab følger med, når de også kan flyttes.
+
 **Note for denne periode** bliver på årets opgave. Skriv tilbagevendende instrukser i **Fast note til kommende perioder** og vælg **Gem noter**. **Historik** viser registreringerne og ændringerne.
 
 ## Arbejdstrin og lukning
