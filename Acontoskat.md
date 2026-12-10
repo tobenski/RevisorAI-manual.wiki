@@ -1,6 +1,16 @@
 # Acontoskat
 
-Åbn **Opgaver** og fold kundens række ud med **Trinoversigt**. **Næste skridt** åbner den relevante registrering. Vælg blyanten for at se **Stamdata**, rette tidsforbrug eller intern frist og skrive en note for perioden eller en fast note til serien. **Arbejdstrin** viser de faglige registreringer, og **Historik** viser, hvem der registrerede dem.
+Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen bruger **Udført** dags dato.
+
+**Rate vurderet**, **Kundens svar**, **Frivillig rate indberettet**, **Betalingsoplysninger sendt** og **Fakturering afklaret** har hver sin række. Hvis kunden fx afslår en frivillig rate, kan du markere indberetning og betalingsoplysninger som **Ikke relevant**.
+
+På et udført trin kan du vælge **Gem dato** eller **Genåbn trin**. Vælg **Ikke relevant** for at fravælge et åbent trin. Et tilbagevendende fravalg følger serien. **Gør relevant igen** ophæver fravalget.
+
+Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave**. Hvis opgaven eller din kompetence kræver en anden godkender, skifter status til **Til godkendelse**. Kollegaen kan gennemgå registreringerne og vælge **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
+
+## Supplerende oplysninger på arbejdssiden
+
+Fra **Stamdata** kan du vælge **Åbn opgavens arbejdsside**. Her kan du gemme supplerende oplysninger og dokumentation. De er valgfrie for registrering og lukning via **Arbejdstrin**.
 
 Kundens koncernrolle bestemmer, om der oprettes en rateopgave. For et omfattet, godkendt selskab planlægges marts og november som særskilte forekomster. Når den ene afsluttes, følger næste rate, også ved årsskifte.
 
@@ -13,9 +23,3 @@ Kundens koncernrolle bestemmer, om der oprettes en rateopgave. For et omfattet, 
 Vurderingen er afklaret ved **Intet behov**, ved afslag eller når betalingsoplysningerne er registreret efter en accepteret indberetning.
 
 På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
-
-## Afslutning
-
-**Rate vurderet** viser **Intet behov**, når der ikke skal foreslås en ekstra betaling. Ved et forslag følger **Kundens svar**. Kun ved accept kommer **Frivillig rate indberettet** og **Betalingsoplysninger sendt** med i rækken. Næste rate bliver først aktuel efter afslutningen af denne.
-
-Medarbejderen vælger det faktiske udfald under **Fakturering**. Når sidste faglige trin, eventuelle supplerende arbejdspunkter og fakturering er afklaret, afslutter RevisorAI opgaven automatisk. Hvis opgaven eller medarbejderens kompetence kræver en anden godkender, skifter status til **Til godkendelse**. Kollegaen åbner opgaven fra **Min dag**, gennemgår registreringerne og vælger **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.

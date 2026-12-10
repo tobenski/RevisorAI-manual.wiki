@@ -1,6 +1,16 @@
 # Budgetudkast
 
-Åbn **Opgaver** og fold kundens række ud med **Trinoversigt**. **Næste skridt** åbner den relevante registrering. Vælg blyanten for at se **Stamdata**, rette tidsforbrug eller intern frist og skrive en note for perioden eller en fast note til serien. **Arbejdstrin** viser de faglige registreringer, og **Historik** viser, hvem der registrerede dem.
+Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen bruger **Udført** dags dato.
+
+Brug **Budgetudkast afleveret** til afleveringsdatoen. **Fakturering afklaret** og eventuelle kundetrin kan registreres i den rækkefølge, de er udført.
+
+På et udført trin kan du vælge **Gem dato** eller **Genåbn trin**. Vælg **Ikke relevant** for at fravælge et åbent trin. Et tilbagevendende fravalg følger serien. **Gør relevant igen** ophæver fravalget.
+
+Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave**. Hvis opgaven eller din kompetence kræver en anden godkender, skifter status til **Til godkendelse**. Kollegaen kan gennemgå registreringerne og vælge **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
+
+## Supplerende oplysninger på arbejdssiden
+
+Fra **Stamdata** kan du vælge **Åbn opgavens arbejdsside**. Her kan du gemme supplerende oplysninger og dokumentation. De er valgfrie for registrering og lukning via **Arbejdstrin**.
 
 ## Opret budgetarbejdet på foreningen
 
@@ -13,9 +23,3 @@ Aktivér budget under andelsboligforeningens **Stamdata → Opgaveaftaler**. Bud
 3. Registrér afleveringen med den konkrete budgetversion og angiv, hvad der eventuelt skal følges op på før generalforsamlingen. Den afsluttede budgetopgave kan genfindes særskilt fra årsregnskabet.
 
 På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
-
-## Afslutning
-
-Vælg **Markér afleveret** under **Budgetudkast afleveret**, når bestyrelsen har fået udkastet. I panelet kan du angive afleveringsdatoen. Fra rækken registrerer **Udført** dags dato. Leveringen gælder kun budgettet for den viste periode.
-
-Medarbejderen vælger det faktiske udfald under **Fakturering**. Når sidste faglige trin, eventuelle supplerende arbejdspunkter og fakturering er afklaret, afslutter RevisorAI opgaven automatisk. Hvis opgaven eller medarbejderens kompetence kræver en anden godkender, skifter status til **Til godkendelse**. Kollegaen åbner opgaven fra **Min dag**, gennemgår registreringerne og vælger **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
