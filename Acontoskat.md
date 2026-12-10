@@ -1,6 +1,6 @@
 # Acontoskat
 
-Åbn **Opgaver**, find kunden og perioden, og vælg blyanten **Rediger opgave**. Under **Stamdata** kan du se den opgaveansvarlige, tidligste start og intern frist. Fra **Min dag** kan du åbne selve opgaven og arbejde med dokumentation og leverancer.
+Åbn **Opgaver** og fold kundens række ud med **Trinoversigt**. **Næste skridt** åbner den relevante registrering. Vælg blyanten for at se **Stamdata**, rette tidsforbrug eller intern frist og skrive en note for perioden eller en fast note til serien. **Arbejdstrin** viser de faglige registreringer, og **Historik** viser, hvem der registrerede dem.
 
 Kundens koncernrolle bestemmer, om der oprettes en rateopgave. For et omfattet, godkendt selskab planlægges marts og november som særskilte forekomster. Når den ene afsluttes, følger næste rate, også ved årsskifte.
 
@@ -14,4 +14,8 @@ Vurderingen er afklaret ved **Intet behov**, ved afslag eller når betalingsoply
 
 På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
 
-Når arbejdstrin og fakturering er afklaret, udfylder du **Udført arbejde** og **Konklusion**. Gem rapporten eller send den til godkendelse, hvis opgaven kræver en anden godkender. **Godkend rapport og afslut** flytter opgaven til **Kunder → Historik → Afsluttede opgaver**. Hvis der efterfølgende kommer nyt materiale, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
+## Afslutning
+
+**Rate vurderet** viser **Intet behov**, når der ikke skal foreslås en ekstra betaling. Ved et forslag følger **Kundens svar**. Kun ved accept kommer **Frivillig rate indberettet** og **Betalingsoplysninger sendt** med i rækken. Næste rate bliver først aktuel efter afslutningen af denne.
+
+Medarbejderen vælger det faktiske udfald under **Fakturering**. Når sidste faglige trin, eventuelle supplerende arbejdspunkter og fakturering er afklaret, afslutter RevisorAI opgaven automatisk. Hvis opgaven eller medarbejderens kompetence kræver en anden godkender, skifter status til **Til godkendelse**. Kollegaen åbner opgaven fra **Min dag**, gennemgår registreringerne og vælger **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
