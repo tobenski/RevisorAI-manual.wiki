@@ -6,7 +6,7 @@
 
 ## Firmaets databehandleraftale
 
-[Åbn vejledningen til firmaaftalen](https://github.com/tobenski/RevisorAI-manual/wiki/Firmaaftale) for at acceptere, overdrage eller hente aftalen med bilag.
+Aftalen med Tobenski IT indgås manuelt uden for appen og spærrer ikke for adgang. [Læs mere om firmaaftalen](https://github.com/tobenski/RevisorAI-manual/wiki/Firmaaftale).
 
 ## ChatGPT og persondata
 

@@ -18,7 +18,7 @@ Firmaadministratoren vælger firmaadressen og bekræfter sin arbejdsmail. Firmae
 
 Følg [Tilslut firmaets Microsoft 365 til RevisorAI](https://github.com/tobenski/RevisorAI-manual/wiki/Microsoft-365-tilslutning). Vejledningen beskriver de to trin, hvilke rettigheder administratorerne skal have, og hvordan SharePoint-opgaven overdrages til en kollega.
 
-Når firmaet er klar, modtager den udpegede firmaadministrator et loginlink. Følg [Firmaets databehandleraftale](https://github.com/tobenski/RevisorAI-manual/wiki/Firmaaftale) ved første login.
+Når firmaet er klar, modtager den udpegede firmaadministrator et loginlink. Efter første login kan administratoren tage arbejdsområdet i brug med det samme. [Databehandleraftalen](https://github.com/tobenski/RevisorAI-manual/wiki/Firmaaftale) indgås manuelt med Tobenski IT.
 
 ## Hvis du går i stå
 

@@ -1,35 +1,17 @@
 # Firmaets databehandleraftale
 
-*Pilotvejledning. Brug den, når firmaets aftaleside vises. Den bindende aftale med bilag frigives særskilt af Tobenski IT.*
+*Gælder version 1.0.0.*
 
-Under **Administration → Stamdata** kan firmaadministratoren åbne firmaets databehandleraftale med Tobenski IT. Ved oprettelse åbner aftaleforløbet efter Microsoft-login. Det gælder både selvbetjent tilmelding og en invitation fra driften. Et eksisterende firma uden registreret accept møder samme forløb.
+Databehandleraftalen mellem revisionsfirmaet og Tobenski IT indgås **manuelt uden for RevisorAI**. Tobenski IT sender aftalen med bilag til firmaet, og firmaets bemyndigede person underskriver den. Skriv til [support@revisorai.dk](mailto:support@revisorai.dk), hvis firmaet endnu ikke har modtaget aftalen.
 
-## Gør aftalen klar
+RevisorAI spærrer ikke for noget, mens aftalen indgås. Firmaadministratoren og medarbejderne kan bruge alle funktioner fra første login, også kunder, import, regnskabsprogrammer, SharePoint-arkiv og ChatGPT-forbindelsen.
 
-1. Log ind på firmaets adresse med din egen firmaadministratorkonto. Angiv revisionsfirmaets juridiske navn, ottecifrede CVR-nummer og adresse med postnummer og by.
-2. Hvis du selv er bemyndiget til at indgå aftalen for revisionsfirmaet, lader du **Bemyndigedes arbejdsmail (valgfri)** stå tom. Hvis fx en partner skal acceptere, skriver du partnerens arbejdsmail. RevisorAI kontrollerer, at den tilhører én aktiv intern konto i firmaets Microsoft 365.
-3. Vælg **Gem og vis aftalen**. Ved overdragelse viser siden navnet og adressen på den valgte person. Send selv det viste loginlink til vedkommende. Personen kan gennemføre accepten uden at få en medarbejder- eller administratorrolle.
-4. Hvis du vil ændre firmanavnet, adressen eller den udpegede person, åbner du **Ret firmanavn, adresse eller bemyndiget**. Gem ændringerne, og gennemgå den nye udgave. Du kan trække en overdragelse tilbage ved at fjerne arbejdsmailen og gemme igen.
+## Tidligere accepterede aftaler i appen
 
-## Læs og acceptér
+Har firmaet tidligere accepteret en aftale i RevisorAI, kan en aktiv firmaadministrator stadig hente kopien under **Administration → Stamdata** ved **Accepterede aftaler** og vælge **Hent aftale med bilag**.
 
-Log ind på det valgte firmas adresse med den bemyndigede arbejdskonto. Kontrollér firma, CVR og aftaleversion. Åbn **Læs hele aftalen med bilag** eller vælg **Hent aftalen med alle bilag**. Tekstfilen kan gemmes og læses før accept.
+## Udlevering og firmaophør
 
-Sæt kryds ved erklæringen om din bemyndigelse, og vælg **Acceptér aftalen på firmaets vegne**. Kvitteringen viser den accepterede version. Du kan afbryde før dette trin og fortsætte senere ved at åbne firmaets loginlink igen. Firmaets kunder, import og integrationer åbner først efter en gyldig accept.
-
-I et udpeget fiktivt prøvefirma viser siden **Prøveaftale for et fiktivt firma** og knappen **Acceptér prøveaftalen**. Brug fiktive firmanavne og stamdata. En prøvegennemførsel gælder kun for prøveversionen i det pågældende firma.
-
-## Hent en tidligere accepteret version
-
-Som aktiv firmaadministrator åbner du **Administration → Stamdata**. Under **Accepterede aftaler** vises version, hvem der accepterede og tidspunkt i dansk tid. Vælg **Hent aftale med bilag** ved den ønskede version. Kopien indeholder den aftale med bilag og parter, som blev vist ved accept. En ny firmaadministrator har adgang til firmaets tidligere accepterede versioner.
-
-## Hvis du går i stå
-
-| Hvad ser du? | Hvad gør du? |
-| --- | --- |
-| Firmaet afventer en frigivet aftale med bilag | Kontakt Tobenski IT på support@revisorai.dk, hvis aftalen skulle være klar til firmaet. Tidligere accepterede kopier findes på aftalesiden for firmaadministratoren. |
-| Kontoen kan ikke findes eller har ingen adgang til aftalen | Brug den udpegede arbejdskonto og den firmaadresse, administratoren sendte. Bed administratoren kontrollere, om mailen tilhører én aktiv intern Microsoft 365-konto, og om en anden person siden er udpeget. |
-| Aftalen er ændret, mens du læste den | Genåbn aftalesiden, og læs den aktuelle version og partsoplysningerne før accept. |
-| Første login efter Microsoft-samtykke fører til aftalesiden | Følg aftaleforløbet. Microsoft-samtykke giver tekniske tilladelser. Accepten af databehandleraftalen registreres særskilt. |
+En aktiv firmaadministrator kan bestille samlet eksport og firmaophør under **Eksport og firmaophør** i menuen, uanset om aftalen er accepteret i appen.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)
