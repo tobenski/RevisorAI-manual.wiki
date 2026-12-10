@@ -13,6 +13,10 @@
 - [Kundeimport](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport) · Opret og opdatér kundekort.
 - [Opgaveimport](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaveimport) · Importér en enkelt opgavetype eller en blandet liste.
 
+## Regnskabsprogrammer
+
+[Fælles login til Dinero og Numina](https://github.com/tobenski/RevisorAI-manual/wiki/Faelles-login) · Tilslut, knyt regnskaber til kunder og frakobl.
+
 ## Opgavelisten
 
 [Søg og filtrér i Opgaver](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaver). Se også, hvordan opgaverne sorteres efter frist.
