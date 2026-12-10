@@ -1,0 +1,13 @@
+Vælg **Opgaver** i venstremenuen for at se firmaets åbne opgaver. Vælg **Mine opgaver**, hvis du kun vil se dem, du selv er ansvarlig for.
+
+## Søg og filtrér
+
+Skriv et kundenavn, et kundenummer eller en del af en opgavetitel i **Søg**. Listen og antallet af fund opdateres, mens du skriver. Du kan kombinere søgningen med filtrene **Medarbejder**, **Opgavetype**, **Status** og **Frist**. Hvert valg gælder hele listen og viser første side af resultatet. Vælg **Nulstil filtre** for at vende tilbage til hele listen.
+
+## Se opgaverne i fristrækkefølge
+
+Opgaven med den tidligste frist står øverst. Har en opgave både en intern og en officiel frist, bruger listen den tidligste af de to. Opgaver uden frist står sidst. Listen viser 20 opgaver pr. side. Du kan vælge 50 eller 100 under **Pr. side** eller bladre med **Forrige** og **Næste**.
+
+## Skift filter under Rediger fordeling
+
+Søgning og filtre virker også under **Rediger fordeling**. Har du ændret en intern frist eller en ansvarlig og vil beholde ændringen, kan du afbryde filterskiftet og vælge **Gem ændringer**, før du søger videre.
