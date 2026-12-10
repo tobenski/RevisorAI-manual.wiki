@@ -8,6 +8,10 @@
 
 [Åbn vejledningen til firmaaftalen](https://github.com/tobenski/RevisorAI-manual/wiki/Firmaaftale) for at acceptere, overdrage eller hente aftalen med bilag.
 
+## ChatGPT og persondata
+
+[Se hvad ChatGPT modtager fra RevisorAI](https://github.com/tobenski/RevisorAI-manual/wiki/ChatGPT-og-persondata), og hvordan CPR-numre og følsomme oplysninger holdes ude.
+
 ## Import fra CSV
 
 - [Kundeimport](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport) · Opret og opdatér kundekort.
