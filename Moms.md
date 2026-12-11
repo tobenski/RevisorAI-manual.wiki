@@ -19,7 +19,7 @@ Den opgaveansvarlige eller en teamleder kan bruge blyanten ved **Forventet tidsf
 
 Vælg **Udført** under det ønskede trin i **Trinoversigt**. Knappen erstattes af dags dato. Markeringen dokumenterer en handling, du allerede har udført. Selve indberetningen sker i indberetningssystemet, og fakturakladden oprettes i firmaets faktureringssystem.
 
-Har du fx afstemt momsen i går, åbner du **Arbejdstrin**, vælger gårsdagens **Udførelsesdato** ved **Moms afstemt** og trykker **Markér udført**. På en åben periode kan du vælge **Gem dato** ved en rettelse eller **Genåbn trin**. Kundegodkendelsen og tidligste start skal være på plads, før du kan færdigmarkere arbejdet.
+Har du fx afstemt momsen i går, åbner du **Arbejdstrin**, vælger gårsdagens **Udførelsesdato** ved **Moms afstemt** og trykker **Markér udført**. På en åben periode kan du vælge **Gem dato** ved en rettelse eller **Genåbn trin**. Kun en afvist kunde spærrer for registreringen.
 
 Vælg **Ikke relevant** på fanen **Arbejdstrin**, når et trin skal udgå fra denne og kommende perioder. En allerede registreret udførelse på en senere periode bevares. På en åben periode kan du vælge **Gør relevant igen**. Fra en afsluttet periode kan du vælge **Gør relevant fra næste periode** for et fast fravalg.
 

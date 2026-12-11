@@ -22,6 +22,7 @@ Gem spørgsmål eller aftaler om dette års regnskab i **Note for denne periode*
 | Formalia | Du har gennemgået de relevante formalia på kunden. |
 | Arbejde startet | Du er begyndt på arbejdet med regnskabet. Angiv den faktiske startdato. |
 | Udkast | Regnskabsudkastet er klar til gennemgang. |
+| Gennemgået af | En kollega eller teamlederen har gennemgået udkastet. Trinnet er slået til som standard. Vælg **Ikke relevant**, hvis kunden ikke skal gennemgås. En registreret teamledergodkendelse på arbejdssiden udfylder trinnet. |
 | Underskrevet | Kunden har underskrevet den aktuelle årsrapport. |
 | iXBRL | Årsrapporten er indberettet og accepteret. |
 | Selvangivelse | Selskabets oplysningsskema er indberettet og accepteret. |

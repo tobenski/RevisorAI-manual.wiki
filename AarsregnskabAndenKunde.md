@@ -12,10 +12,13 @@ Ved balancedag 31. marts 2027 viser **Regnskabsår** **2026/2027**. Ved balanced
 2. Formalia
 3. Arbejde startet
 4. Udkast
-5. Underskrevet
-6. Moms EA
-7. Mail til kunde
-8. Faktureret
+5. Gennemgået af
+6. Underskrevet
+7. Moms EA
+8. Mail til kunde
+9. Faktureret
+
+**Gennemgået af** er slået til som standard. Markér det, når en kollega eller teamlederen har gennemgået udkastet, eller vælg **Ikke relevant**.
 
 Som opgaveansvarlig eller teamleder kan du vælge **Udført** i opgavelistens **Trinoversigt**. Det registrerer dags dato. Under **Arbejdstrin** kan du vælge en anden udførelsesdato til og med i dag, rette datoen, genåbne et trin eller vælge **Ikke relevant**. Et fast fravalg gælder også i senere åbne år i samme serie. En allerede registreret udførelse i et senere år bevares. Kundens supplerende trin vises før **Faktureret**.
 
