@@ -25,6 +25,10 @@ Aftalen med Tobenski IT indgås manuelt uden for appen og spærrer ikke for adga
 
 [Søg og filtrér i Opgaver](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaver). Se også, hvordan opgaverne sorteres efter frist.
 
+## Løbende og Kontoroverblik
+
+[Følg moms og bogføring for alle kunder, og se overskredne frister, rykkerliste og kunder uden godkendelse](https://github.com/tobenski/RevisorAI-manual/wiki/Loebende-og-kontoroverblik).
+
 ## Opgavetyper
 
 - [Bogføring](https://github.com/tobenski/RevisorAI-manual/wiki/Bogfoering)
