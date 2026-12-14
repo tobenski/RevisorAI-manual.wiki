@@ -14,7 +14,7 @@ Begge sider findes i venstremenuen og kan bruges af alle medarbejdere. De viser 
 | Stiplet | Perioden er ikke slut endnu. |
 
 1. Vælg **Løbende** i venstremenuen.
-2. Vælg eventuelt **År**, **Ansvarlig** og **Kun kunder der er bagud**, og tryk **Vis**. Du kan også søge efter kundenavn eller kundenummer.
+2. Vælg eventuelt **År**, **Ansvarlig** og **Kun kunder der er bagud**, og tryk **Vis**. Du kan også søge efter kundenavn eller kundenummer. Listen viser 20 kunder pr. side. Brug **Næste** og **Forrige** under listen, eller vælg 50 eller 100 under **Pr. side**. Antallet over listen tæller alle sider.
 3. Hold musen over en boks for at se periode, status, frist og ansvarlig. Klik på boksen for at åbne opgaven og registrere trinene.
 
 Kolonnen **Bagud** tæller kundens perioder med overskredet frist. Tallet over skemaet viser det samlede antal.
