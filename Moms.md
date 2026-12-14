@@ -17,7 +17,7 @@ Den opgaveansvarlige eller en teamleder kan bruge blyanten ved **Forventet tidsf
 | Moms indberettet / tal overdraget | Når firmaet har indberettet, eller du har overdraget tallene til kunden, som selv indberetter. |
 | Faktureret | Når periodens fakturering er håndteret. |
 
-Vælg **Udført** under det ønskede trin i **Trinoversigt**. Knappen erstattes af dags dato. Markeringen dokumenterer en handling, du allerede har udført. Selve indberetningen sker i indberetningssystemet, og fakturakladden oprettes i firmaets faktureringssystem.
+Klik på trinnets knap i **Trinoversigt**, **Modtaget**, **Afstemt**, **Indberettet** eller **Faktureret**. Knappen erstattes af dags dato. Klik på datoen i **Trinoversigt** for at rette den i en lille boks: vælg en ny dato og **Gem dato**, eller vælg **Ikke færdig alligevel** for at genåbne trinnet. Markeringen dokumenterer en handling, du allerede har udført. Selve indberetningen sker i indberetningssystemet, og fakturakladden oprettes i firmaets faktureringssystem.
 
 Har du fx afstemt momsen i går, åbner du **Arbejdstrin**, vælger gårsdagens **Udførelsesdato** ved **Moms afstemt** og trykker **Markér udført**. På en åben periode kan du vælge **Gem dato** ved en rettelse eller **Genåbn trin**. Kun en afvist kunde spærrer for registreringen.
 

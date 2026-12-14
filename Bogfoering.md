@@ -27,7 +27,7 @@ Brug blyanten ved **Intern frist** og vælg **Gem intern frist**. Nye perioder b
 | Afstemt | Når du har afstemt perioden. Ét klik bekræfter dit arbejde. |
 | Faktureret | Når faktureringen for perioden er håndteret. Markeringen registrerer resultatet i RevisorAI. |
 
-I opgavelisten kan du bruge **Næste skridt** eller åbne **Trinoversigt** og vælge **Udført** under det ønskede trin. Dagens dato erstatter knappen. Hvis du fx bogførte i går, åbner du **Arbejdstrin**, vælger gårsdagens **Udførelsesdato** og trykker **Markér udført**. På en åben periode kan du rette en registrering med **Gem dato** eller **Genåbn trin**. Tjek kundegodkendelse og tidligste start, hvis arbejdet endnu ikke kan registreres.
+I opgavelisten kan du bruge **Næste skridt** eller åbne **Trinoversigt** og klikke på trinnets knap: **Modtaget**, **Bogført**, **Afstemt** eller **Faktureret**. Dagens dato erstatter knappen. Klik på datoen i **Trinoversigt** for at rette den i en lille boks: vælg en ny dato og **Gem dato**, eller vælg **Ikke færdig alligevel** for at genåbne trinnet. Hvis du fx bogførte i går, åbner du **Arbejdstrin**, vælger gårsdagens **Udførelsesdato** og trykker **Markér udført**. På en åben periode kan du rette en registrering med **Gem dato** eller **Genåbn trin**. Tjek kundegodkendelse og tidligste start, hvis arbejdet endnu ikke kan registreres.
 
 Vælg **Ikke relevant** i opgavepanelet, når et trin skal udgå fra denne periode og frem. Det gælder også allerede oprettede, åbne perioder i samme serie. En udførelsesdato, som en kollega allerede har registreret i en senere periode, bevares. Vælg **Gør relevant igen** for at genoptage trinnet. Fra en afsluttet periode kan du vælge **Gør relevant fra næste periode**.
 

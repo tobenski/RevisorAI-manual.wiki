@@ -17,7 +17,7 @@ Klik på opgavenavnet eller blyanten **Rediger opgave** i opgavelisten. Under **
 | Konklusion afleveret | Når kunden har modtaget din konklusion. Markeringen registrerer afleveringen. |
 | Faktureret | Når du har håndteret faktureringen for gennemgangen. |
 
-Vælg **Trinoversigt** på opgaven i listen. **Udført** gemmer dags dato ved det valgte trin. Vil du fx registrere, at konklusionen blev afleveret i går, åbner du **Arbejdstrin**, vælger gårsdagens **Udførelsesdato** og trykker **Markér udført**. På en åben opgave kan du rette en dato med **Gem dato** eller vælge **Genåbn trin**. Vælg **Ikke relevant**, når et trin udgår fra denne gennemgang. **Gør relevant igen** gendanner trinnet, mens opgaven er åben.
+Vælg **Trinoversigt** på opgaven i listen. Trinnets knap (**Modtaget**, **Gennemgået**, **Afleveret** eller **Faktureret**) gemmer dags dato ved trinnet. Klik på datoen i **Trinoversigt** for at rette den i en lille boks: vælg en ny dato og **Gem dato**, eller vælg **Ikke færdig alligevel** for at genåbne trinnet. Vil du fx registrere, at konklusionen blev afleveret i går, åbner du **Arbejdstrin**, vælger gårsdagens **Udførelsesdato** og trykker **Markér udført**. På en åben opgave kan du rette en dato med **Gem dato** eller vælge **Genåbn trin**. Vælg **Ikke relevant**, når et trin udgår fra denne gennemgang. **Gør relevant igen** gendanner trinnet, mens opgaven er åben.
 
 Når alle fire trin er udført eller sat til **Ikke relevant**, afsluttes opgaven automatisk. Resttiden bliver nul. Du kan genfinde den under **Kunder → Historik → Afsluttede opgaver**. Opgavens **Historik** viser registreringerne. En ny gennemgang skal oprettes særskilt med sin egen periode, note og arbejdstrin.
 
