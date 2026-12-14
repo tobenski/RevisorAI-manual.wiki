@@ -20,6 +20,12 @@ Fortsæt selv, hvis din konto har de nødvendige SharePoint-rettigheder. Ellers 
 
 Den person, der tildeler adgang, skal være **SharePoint Administrator** eller højere og medlem af det nye arkivwebsted. Den udpegede firmaadministrator i RevisorAI kan være en anden person.
 
+Arkivwebstedet oprettes med firmaets udpegede administrator i RevisorAI som ejer. Er det en anden person end den, der laver SharePoint-trinnet, stopper det sidste trin med **HTTP 403**. Gør så sådan:
+
+1. Åbn **SharePoint Admin Center → Websteder → Aktive websteder** og søg på **RevisorAI**.
+2. Vælg webstedet → **Medlemskab** → **Webstedsadministratorer** → **Tilføj webstedsadministratorer**, tilføj dig selv, og gem.
+3. Vent et par minutter, og vælg **Fortsæt opsætningen** i RevisorAI. Har du lukket fanen, åbner du opsætningsmailen igen.
+
 | Delegeret tilladelse | Hvad bruger opsætningsappen den til? |
 | --- | --- |
 | SharePoint · `AllSites.FullControl` | Opretter firmaets arkivwebsted og kontrollerer, at det er klar. |
