@@ -12,6 +12,10 @@ Aftalen med Tobenski IT indgås manuelt uden for appen og spærrer ikke for adga
 
 [Se hvad ChatGPT modtager fra RevisorAI](https://github.com/tobenski/RevisorAI-manual/wiki/ChatGPT-og-persondata), og hvordan CPR-numre og følsomme oplysninger holdes ude.
 
+## Kunder
+
+[Kundekort](https://github.com/tobenski/RevisorAI-manual/wiki/Kundekort) · Åbn kundens mappe i SharePoint, og registrér kundeopstarten enkeltvis eller alle punkter på én gang.
+
 ## Import fra CSV
 
 - [Kundeimport](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport) · Opret og opdatér kundekort.
