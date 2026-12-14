@@ -27,7 +27,7 @@ Eksempel: *2010 Testkunde ApS* har kvartalsmoms. Står **3. kvt.** gult, er moms
 
 - De gule og hvide felter øverst viser **Overskredne frister**, **Frist inden for 14 dage**, **Opgaver uden ansvarlig**, **Til godkendelse** og **Kunder uden kundegodkendelse**. Klik på et felt for at åbne den filtrerede opgaveliste.
 - **Aktive opgaver pr. medarbejder** viser hver medarbejders aktive opgaver. Rød er overskredet, brun er frist inden for 14 dage. Klik på en medarbejder for at se vedkommendes opgaver.
-- **Kunder uden kundegodkendelse** er kun en advarsel. Arbejdet kan fortsætte. En kunde med afgørelsen **Afvist** står særskilt og spærrer for arbejde.
+- Listen **Kunder uden kundegodkendelse** vises kun, når der er sådanne kunder. Arbejdet kan fortsætte for dem. En kunde med afgørelsen **Afvist** står særskilt og spærrer for arbejde.
 - **Rykkerliste** viser opgaver, hvor perioden er slut, og materialet ikke er modtaget. Den ældste står øverst, med antal dage siden perioden sluttede.
 
 ## Hvis en kunde mangler
