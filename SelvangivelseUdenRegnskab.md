@@ -25,3 +25,5 @@ Bekræft indkomstår, virksomhed og ordning samt eventuel **Indkomst- og formueo
 En kunde med en selvangivelsesaftale uden særskilt regnskab kan få indberetningen registreret uden først at afslutte en regnskabsopgave. Hvis en manuelt oprettet opgave er sat op med virksomhed, kontrollerer appen også, om årets klasse A-regnskab er afsluttet.
 
 På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+
+**Frist.** Selvangivelsen får automatisk en officiel frist året efter indkomståret: 1. juli for en kunde med typen **Personlig virksomhed** og ellers 1. maj. Falder datoen i en weekend eller på en helligdag, flyttes den til næste arbejdsdag. Du kan rette fristen under **Stamdata**.

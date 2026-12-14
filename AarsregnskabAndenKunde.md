@@ -44,3 +44,5 @@ Dokumentér den leverede regnskabsversion. Hvis skattearket er uden relevans for
 På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
 
 Kommer der nyt materiale efter lukning, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
+
+**Frist for personlig virksomhed.** Regnskabet får automatisk den officielle frist 1. juli året efter regnskabsåret, samme dag som oplysningsskemaet skal være indberettet. Falder datoen i en weekend eller på en helligdag, flyttes den til næste arbejdsdag.

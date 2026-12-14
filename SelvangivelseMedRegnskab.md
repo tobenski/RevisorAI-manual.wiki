@@ -25,3 +25,5 @@ Bekræft indkomstår, virksomhed og ordning samt eventuel **Indkomst- og formueo
 3. Hvis der er aftalt indkomst- og formueopgørelse, vælger du den arkiverede version og bekræfter de krævede underskrifter fra kunde, godkendt revisor og eventuelt ægtefælle.
 
 På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+
+**Frist.** Selvangivelsen får automatisk den officielle frist 1. juli året efter indkomståret, fordi kunden har virksomhed. Falder datoen i en weekend eller på en helligdag, flyttes den til næste arbejdsdag. Du kan rette fristen under **Stamdata**.
