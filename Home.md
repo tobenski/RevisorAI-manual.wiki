@@ -16,6 +16,10 @@ Aftalen med Tobenski IT indgås manuelt uden for appen og spærrer ikke for adga
 
 [Kundekort](https://github.com/tobenski/RevisorAI-manual/wiki/Kundekort) · Åbn kundens mappe i SharePoint, og registrér kundeopstarten enkeltvis eller alle punkter på én gang.
 
+## Planlægning
+
+[Dagsplan](https://github.com/tobenski/RevisorAI-manual/wiki/Dagsplan) · Se dagens arbejde, næste arbejdsdag, kommende frister og dagens prioritet.
+
 ## Import fra CSV
 
 - [Kundeimport](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport) · Opret og opdatér kundekort.
