@@ -1,6 +1,6 @@
 # Selvangivelse uden regnskabsopgave
 
-Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen bruger **Udført** dags dato.
+Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen registrerer trinnets knap dags dato. Knapperne hedder **Afklaret** (årets omfang), **Indberettet**, **Kontrolleret**, **Underskrevet** og **Afklaret** (fakturering). Klik på datoen for at rette den eller vælge **Ikke færdig alligevel**.
 
 Registrér **Årets omfang**, **Selvangivet**, **Årsopgørelse kontrolleret**, **Indkomst- og formueopgørelse underskrevet** og **Fakturering afklaret** på personens egen opgave. **Formalia** vises, når kontrollen hører til denne opgave. Brug **Ikke relevant**, hvis en opgørelse ikke er aftalt.
 

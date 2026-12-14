@@ -1,6 +1,6 @@
 # Acontoskat
 
-Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen bruger **Udført** dags dato.
+Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen registrerer trinnets knap dags dato. Knapperne hedder **Vurderet**, **Modtaget** (kundens svar), **Indberettet**, **Sendt** (betalingsoplysninger) og **Afklaret** (fakturering). Klik på datoen for at rette den eller vælge **Ikke færdig alligevel**.
 
 **Rate vurderet**, **Kundens svar**, **Frivillig rate indberettet**, **Betalingsoplysninger sendt** og **Fakturering afklaret** har hver sin række. Hvis kunden fx afslår en frivillig rate, kan du markere indberetning og betalingsoplysninger som **Ikke relevant**.
 

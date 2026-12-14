@@ -1,6 +1,6 @@
 # Forbrugsregnskab
 
-Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen bruger **Udført** dags dato.
+Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen registrerer trinnets knap dags dato. Knapperne hedder **Afleveret** og **Afklaret** (fakturering). Klik på datoen for at rette den eller vælge **Ikke færdig alligevel**.
 
 Registrér afleveringsdatoen på **Forbrugsregnskab afleveret**. **Fakturering afklaret** og eventuelle kundetrin kan registreres uafhængigt af afleveringen.
 

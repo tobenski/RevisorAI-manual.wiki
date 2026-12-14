@@ -1,6 +1,6 @@
 # Engagementsforespørgsler
 
-Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen bruger **Udført** dags dato.
+Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen registrerer trinnets knap dags dato. Knapperne hedder **Sendt** (fuldmagt), **Modtaget** (underskrevet fuldmagt), **Sendt** (til banken), **Modtaget** (banksvar) og **Afklaret** (fakturering). Klik på datoen for at rette den eller vælge **Ikke færdig alligevel**.
 
 Rækkerne er **Fuldmagt sendt**, **Underskrevet fuldmagt**, **Sendt til banken**, **Banksvar modtaget** og **Fakturering afklaret**. Du kan bekræfte hvert trin direkte. På arbejdssiden kan du desuden følge de enkelte banker og deres dokumentversioner.
 
