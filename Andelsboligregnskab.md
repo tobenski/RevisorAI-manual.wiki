@@ -50,3 +50,5 @@ Registrér materialedato, rapportversion og afsluttet revision. Efter mødet reg
 På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
 
 Kommer der nyt materiale efter lukning, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
+
+**Frist.** Et nyt andelsboligregnskab får en foreløbig intern frist 3 måneder efter balancedagen, fx 31. marts ved kalenderår. Når generalforsamlingens dato registreres, bliver fristen som standard 4 uger (28 dage) før mødet. Antallet af dage kan rettes i feltet **Dage fra regnskabsfrist til mødet**.
