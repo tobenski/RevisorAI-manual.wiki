@@ -10,7 +10,9 @@ Brug denne vejledning, når du har modtaget opsætningsmailen fra firmaets tilme
 | --- | --- |
 | `User.Read.All` | Giver læseadgang til organisationens brugerprofiler. RevisorAI bruger den til at finde og kontrollere de medarbejderkonti, firmaet tilknytter. |
 | `Sites.Selected` | Giver adgang til særskilt tildelte SharePoint-websteder. På firmaets arkiv får RevisorAI fuld kontrol til at håndtere bilag, biblioteker, mapper og medarbejderadgang. |
-| `Calendars.ReadBasic.All`, hvis den vises | Giver adgang til grundlæggende kalenderoplysninger i organisationens postkasser. RevisorAI henter tidspunkter og optagetstatus for de medarbejdere, der tilvælger kalenderen. |
+| `Calendars.ReadBasic.All` | Giver adgang til grundlæggende kalenderoplysninger (tidspunkt, emne og optagetstatus, ikke aftalernes indhold) i organisationens postkasser. RevisorAI læser kun kalenderen hos de medarbejdere, der selv tilvælger den. |
+
+Har firmaet godkendt RevisorAI, før kalendertilladelsen kom med, viser kalendersiden »Kalenderen kunne ikke læses«. Firmaets Microsoft 365-administrator åbner da **Entra admin center → Enterprise applications → RevisorAI – firmatilslutning → Permissions** og vælger **Grant admin consent** for organisationen.
 
 Programtilladelserne kan bruges, uden at en administrator er logget ind. Hvis tilmeldingen omfatter et arkiv, fortsætter du til trin 2. Ved tilmelding uden arkiv afsluttes opsætningen efter godkendelsen.
 
