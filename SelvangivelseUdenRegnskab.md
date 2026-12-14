@@ -2,7 +2,7 @@
 
 Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen registrerer trinnets knap dags dato. Knapperne hedder **Afklaret** (årets omfang), **Indberettet**, **Kontrolleret**, **Underskrevet** og **Afklaret** (fakturering). Klik på datoen for at rette den eller vælge **Ikke færdig alligevel**.
 
-Registrér **Årets omfang**, **Selvangivet**, **Årsopgørelse kontrolleret**, **Indkomst- og formueopgørelse underskrevet** og **Fakturering afklaret** på personens egen opgave. **Formalia** vises, når kontrollen hører til denne opgave. Brug **Ikke relevant**, hvis en opgørelse ikke er aftalt.
+Registrér **Årets omfang**, **Selvangivet**, **Årsopgørelse kontrolleret**, **Indkomst- og formueopgørelse underskrevet** og **Fakturering afklaret** på personens egen opgave. Trinnet for indkomst- og formueopgørelsen vises kun, når det er valgt på kundens stamdata (**Skal vi udarbejde en indkomst- og formueopgørelse (DPR)?**). **Formalia** vises, når kontrollen hører til denne opgave. Brug **Ikke relevant**, hvis en opgørelse ikke er aftalt.
 
 På et udført trin kan du vælge **Gem dato** eller **Genåbn trin**. Vælg **Ikke relevant** for at fravælge et åbent trin. Et tilbagevendende fravalg følger serien. **Gør relevant igen** ophæver fravalget.
 
