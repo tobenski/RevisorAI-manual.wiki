@@ -12,7 +12,7 @@ Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**
 
 Fra **Stamdata** kan du vælge **Åbn opgavens arbejdsside**. Her kan du gemme supplerende oplysninger og dokumentation. De er valgfrie for registrering og lukning via **Arbejdstrin**.
 
-Kundens koncernrolle bestemmer, om der oprettes en rateopgave. For et omfattet, godkendt selskab planlægges marts og november som særskilte forekomster. Når den ene afsluttes, følger næste rate, også ved årsskifte.
+Kundens koncernrolle bestemmer, om der oprettes en rateopgave. For et selskab med rollen **Ikke i koncern** eller **Administrationsselskab i koncern** oprettes rateopgaven, så snart kundetypen er gemt. Den venter ikke på firmaets godkendelse i Creditro, men en afvist kunde får ingen opgave. Den første opgave er den næste rate, hvis frist ikke er overskredet. Oprettes kunden fx i december, er det marts året efter. Marts og november er særskilte forekomster. Når den ene afsluttes, følger næste rate, også ved årsskifte. Opgaven findes på kundekortets fane **Aktive opgaver** og i **Opgaver**, også før tidligste start.
 
 ## Beregn og dokumentér raten
 
