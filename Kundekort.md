@@ -37,9 +37,9 @@ Vælg **Ret** ud for punktet. Brug **Gem dato** for at rette datoen, eller **Mar
 
 Når KYC er fuldført, vælger du afgørelsesdatoen under **Firmaets egenvurdering i Creditro** og klikker på **Godkendt** eller **Afvist**. En afvisning spærrer for arbejde på kundens opgaver.
 
-### Slet eller ophør kunde
+### Ophør: slet eller afslut kunde
 
-Kun en teamleder kan fjerne en kunde. Åbn **Kunder**, klik på kunden og gå til fanen **Stamdata**. Nederst står **Slet eller ophør kunde**.
+Fanen **Ophør** på kundekortet kan kun ses af teamledere og administratorer. Åbn **Kunder**, klik på kunden og vælg fanen **Ophør**. En teamleder kan slette, lade kunden ophøre og anmode om sletning. En administrator godkender eller afviser en anmodning om sletning.
 
 - **Slet kunde** findes kun, når der ikke er registreret arbejde på kundens opgaver og ingen dokumenter. Brug den til en kunde, der er oprettet ved en fejl. Sæt flueben i bekræftelsen og klik **Slet kunde**. Kunden, kundeopstarten og de planlagte opgaver slettes helt, og du kommer tilbage til kundelisten med teksten **Kunden er slettet**. Kundens mappe i SharePoint bliver ikke slettet.
 - **Ophør kunde** bruges, når kunden har registreret arbejde. Vælg **Ophørsdato**, skriv eventuelt en begrundelse og klik **Ophør kunde**. Kunden skjules på kundelisten, og der oprettes ingen nye opgaver. Planlagte opgaver uden registreret arbejde fjernes. Opgaver med registreret arbejde bliver stående, så de kan afsluttes. Historikken bevares.
