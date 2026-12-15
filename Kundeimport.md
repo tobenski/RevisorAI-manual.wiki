@@ -43,10 +43,14 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 | 21. Budget for andelsboligforening | Ja/nej til at udarbejde budget. |
 | 22. Forbrugsopgørelse for andelsboligforening | Ja/nej til at udarbejde forbrugsopgørelsen. |
 
+## Initialer på medarbejderne
+
+Mange kundelister angiver den ansvarlige med initialer, fx `KPR`. Som firmaadministrator skriver du initialerne under **Administration → Brugere og adgang**. Brug **Tilknyt medarbejder** for en ny medarbejder, eller **Redigér** ud for en eksisterende, udfyld **Initialer** og vælg **Gem ændring**. Initialerne skal være entydige i firmaet. Derefter kan kolonnen med initialer tilknyttes **Kundeansvarlig** i importen.
+
 ## Importér kundelisten
 
 1. Vælg **Vælg CSV-fil**. Gennemse udsnittet, og vælg **Tilknyt felter**. Både komma og semikolon kan adskille kolonnerne. Hver fil kan rumme op til 2.000 datarækker, 100 kolonner og 2 MB.
-2. Vælg kundekortfelt for hver relevant kolonne. Lad øvrige kolonner stå på **Bruges ikke**. For kundeansvarlig kan du angive en aktiv medarbejders arbejdsmail eller et entydigt navn.
+2. Vælg kundekortfelt for hver relevant kolonne. Lad øvrige kolonner stå på **Bruges ikke**. For kundeansvarlig kan du angive en aktiv medarbejders initialer, arbejdsmail eller et entydigt navn. Initialerne er dem, der står under **Administration → Brugere og adgang**. Store og små bogstaver er ligegyldige.
 3. Vælg **Gennemgå kunder**. Kundenummeret genkender kundekortet i firmaet. Åbn **Se felter** for at kontrollere værdierne. Ved en ændring ser du den tidligere og den foreslåede værdi. Markér **Godkend ændring** på de rækker, du vil opdatere. Tomme felter bevarer tidligere værdier.
 4. Vælg **Godkend import**. Resultatet viser hver række som **Oprettet**, **Opdateret**, **Oversprunget** eller **Afvist**. Kontrollér kundekortet under **Kunder**. Ret eventuelle afviste rækker, og indlæs filen igen.
 
