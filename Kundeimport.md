@@ -52,6 +52,7 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 
 ## Hvis en række kræver afklaring
 
+- Kundenavnet må højst fylde 100 tegn og må ikke indeholde CPR-nummer eller tegnene `<` og `>`. Navne som *Svendsens El A/S* og *Brædstrup Fjernvarme A.m.b.a.* importeres uændret. Kun mappen i SharePoint får et tilladt navn.
 - Et kundenummer må kun optræde én gang pr. fil. Bevar foranstillede nuller, og kontrollér nummeret mod kundelisten.
 - Kontrollér kundetypen, når du medtager opgaveaftaler. Angiv fx *Selskab* for koncernrolle og *Andelsboligforening* for forbrugsopgørelse. Tilknyt erklæringstypen sammen med et eventuelt startår.
 - Ægtefællens nummer skal tilhøre en eksisterende kunde. Ved opstart kan du importere begge kundekort først og derefter genimportere med tilknytningen.

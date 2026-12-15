@@ -2,7 +2,7 @@
 
 ## Kundens mappe i SharePoint
 
-På fanen **Stamdata** åbner linket **Dokumenter** kundens egen mappe i SharePoint i en ny fane. Findes mappen ikke endnu, opretter RevisorAI den automatisk første gang, du klikker. For en kunde, som firmaet har afvist, oprettes ingen mappe.
+På fanen **Stamdata** åbner linket **Dokumenter** kundens egen mappe i SharePoint i en ny fane. Findes mappen ikke endnu, opretter RevisorAI den automatisk første gang, du klikker. For en kunde, som firmaet har afvist, oprettes ingen mappe. Mappen hedder kundenummer og navn, fx *472 - Svendsens El A-S*. Tegn, som SharePoint ikke tillader i mappenavne, fx `/`, bliver erstattet med en bindestreg, og et punktum til sidst udelades. Kundens navn i RevisorAI bevares, som det er skrevet.
 
 ## Kundeopstart
 
