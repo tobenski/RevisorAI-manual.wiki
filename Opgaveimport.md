@@ -29,7 +29,7 @@ Kundenummer, opgavetype og periode skal være kendt for hver række. Periode kan
 ## Godkend og kontrollér
 
 1. Vælg **Gennemgå opgaver**. Se antallet pr. opgavetype. Kontrollér kunde, periode, ansvarlig og frist pr. række. **Se felter** viser også startdato, begge frister, tidsestimat og gentagelse.
-2. Gå tilbage til **Tilknyt felter**, hvis et typematch er forkert. Ved ukendt kunde, tvetydig medarbejder eller manglende frist viser rækken, hvad du skal afklare.
+2. Gå tilbage til **Tilknyt felter**, hvis et typematch er forkert. Ved ukendt kunde, tvetydig medarbejder eller manglende frist viser rækken, hvad du skal afklare. Åbn **Ret rækken** på en række til afklaring for at rette værdierne eller vælge ansvarlig og opgavetype på en liste. Vælg derefter **Gennemgå rækken igen**.
 3. Kundenummer, opgavetype og periode bruges til at genkende en selvstændig opgave. En uændret række springes over. Markér **Godkend ændring** for at tildele en eksisterende opgave til en anden medarbejder. Ret eksisterende frister og gentagelser på selve opgaven. Afsluttede opgaver, opgaver til godkendelse og igangværende overdragelser kræver særskilt behandling ved ejerskifte.
 4. Vælg **Godkend import**. Afstem oprettede, opdaterede, oversprungne og afviste rækker med listen. Afklarede rækker kan gemmes, mens afviste rækker bliver stående i resultatet. Ved en afbrudt forbindelse kan du genindlæse den samme fil og gennemgå resultatet igen.
 5. Åbn kunden eller **Firmaets opgaver** for at kontrollere de gemte opgaver. Medarbejderen kan følge egne opgaver på **Min dag**. Kundegodkendelsen og de almindelige arbejdsregler gælder efter importen.
