@@ -29,6 +29,17 @@ Når mindst to punkter mangler, står **Fuldfør alle manglende punkter** neders
 
 Alle punkter, der stod som **Mangler**, får samme udførelsesdato. Punkter, der allerede var fuldført, beholder deres dato. **Firmaets egenvurdering i Creditro** (Godkendt eller Afvist) og **Fast medarbejder og opstartsopgave** registreres fortsat hver for sig, fordi de er valg og ikke blot afkrydsninger.
 
+### Eksisterende kunder: registrér kundeopstarten for alle på én gang
+
+Kunder, som firmaet havde før RevisorAI, fx efter en [kundeimport](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport), har allerede været gennem kundeopstarten i firmaets tidligere system. Firmaadministratoren kan registrere den samlet i stedet for at åbne hver kunde.
+
+1. Vælg **Administration** og fanen **Kundeopstart**. Siden viser, hvor mange aktive kunder der mangler et eller flere punkter. Åbn **Vis de … kunder** for at se listen.
+2. Fjern fluebenet ved de punkter, der ikke skal registreres. Ud for hvert punkt står, hvor mange kunder der mangler det. **LassoX-rapport** gælder kun kunder med kundetypen *Selskab*.
+3. Vælg datoen i **Udført den**.
+4. Sæt flueben i **Jeg bekræfter, at kundeopstarten er gennemført for disse kunder uden for RevisorAI**, og klik på **Registrér kundeopstart for … kunder**.
+
+Siden viser derefter **Kundeopstart er registreret for … kunder**. Kun punkter, der stod som **Mangler**, bliver fuldført, og hver registrering får teksten *Samlet registrering af eksisterende kunde* på kundens fane **Historik**. Punkter, der allerede var fuldført, beholder deres dato. **Firmaets egenvurdering i Creditro: Godkendt** registreres kun for kunder, hvor KYC i Creditro er fuldført, og aldrig for en kunde, der er afvist. Ophørte kunder og kunder, der venter på sletning, springes over. Er en kunde registreret forkert, retter du den på kundens fane **Kundeopstart**.
+
 ### Ret en registrering
 
 Vælg **Ret** ud for punktet. Brug **Gem dato** for at rette datoen, eller **Markér som mangler**, hvis punktet blev fuldført ved en fejl. Alle registreringer kan ses på fanen **Historik**.

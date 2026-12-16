@@ -62,6 +62,6 @@ Mange kundelister angiver den ansvarlige med initialer, fx `KPR`. Som firmaadmin
 - Ægtefællens nummer skal tilhøre en eksisterende kunde. Ved opstart kan du importere begge kundekort først og derefter genimportere med tilknytningen.
 - En beskyttet kundetype kræver den sædvanlige gennemgang på kundekortet. En API-forbindelse administreres under **Fælles login**.
 
-Kundegodkendelsen registreres særskilt. Importen opretter ingen *Kundeoprettelse*-opgave. Opgaveaftaler på kundekortet kan udløse firmaets almindelige opgaver.
+Kundegodkendelsen registreres særskilt. Er kunderne eksisterende kunder, kan firmaadministratoren bagefter registrere kundeopstarten for dem alle under **Administration → Kundeopstart**, se [Kundekort](https://github.com/tobenski/RevisorAI-manual/wiki/Kundekort). Importen opretter ingen *Kundeoprettelse*-opgave. Opgaveaftaler på kundekortet kan udløse firmaets almindelige opgaver.
 
 [Opgaveimport](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaveimport) · [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)
