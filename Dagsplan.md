@@ -1,10 +1,34 @@
 # Dagsplan
 
+**Dagsplan** i venstremenuen lægger dine opgaver ind i resten af arbejdsdagen, så du kan se, om tiden slår til, og hvilke frister der er i fare. Planen bygger på din arbejdstid, dit fravær, opgavernes forventede tidsforbrug og eventuelt din Microsoft 365-kalender.
 
-Åbn **Min profil → Integrationer** og vælg **Forbind Microsoft 365-kalender**. Vælg **Tilbage til dagsplanen**. Status øverst viser, om kalenderen blev læst, og **Kalendertid** viser den optagede tid i resten af arbejdsdagen. Du kan frakoble kalenderen fra samme sted i profilen. Overlappende aftaler tæller én gang inden for arbejdstiden. En ledig aftale eller en aftale om andet arbejdssted optager ingen tid. Ved læsefejl viser dagsplanen et skøn. Brug **Prøv igen** på profilen til at kontrollere adgangen. RevisorAI gemmer dit kalender­valg. Optagede tidsrum behandles under beregningen.
+## Dagens arbejde og frister
 
-Under **Dagens arbejde** ser du opgaver, pauser, kalendertid og ledig tid. Hvis dit fravær kun er angivet i timer, vises opgavernes varighed. Når arbejdsdagen er slut, eller du ikke arbejder i dag, viser kortet planen for **Næste arbejdsdag**. Kunder vises som kundenummer og navn, fx **101 - Fjordblik ApS**. Under **Officielle frister i fare** kan du se kunden, opgaven, den officielle frist og hvor meget arbejdstid der mangler. Den nærmeste officielle frist står først. Denne liste og **Kommende frister** viser hver 10 frister pr. side og kan bladres uafhængigt. Brug **Forrige** og **Næste** under listen, eller vælg 20 eller 50 frister pr. side. Klik på en opgave i tidslinjen eller fristlisten for at åbne opgavepanelet.
+Under **Dagens arbejde** ser du opgaver, pauser, kalendertid og ledig tid. Hvis dit fravær kun er angivet i timer, vises opgavernes varighed. Når arbejdsdagen er slut, eller du ikke arbejder i dag, viser kortet planen for **Næste arbejdsdag**. Kunder vises som kundenummer og navn, fx **101 - Fjordblik ApS**.
 
-Vælg **Akut opgave for i dag**, og gem. Lange navne forkortes i listen. Hold musen over et valg for at se hele teksten. Når du har gemt, kan du se, hvilke opgaver der skubbes, hvor mange timer det koster og hvilke frister der er i fare. Vælg **Ingen** for at ophæve prioriteringen. Når du venter på en kunde eller kollega, gemmer du ventestatus og en kort beskrivelse på opgaven. Dagsplanen viser et forslag til opfølgning og andre opgaver, du kan gå videre med.
+Under **Officielle frister i fare** kan du se kunden, opgaven, den officielle frist og hvor meget arbejdstid der mangler. Den nærmeste officielle frist står først. Denne liste og **Kommende frister** viser hver 10 frister pr. side og kan bladres hver for sig. Brug **Forrige** og **Næste** under listen, eller vælg 20 eller 50 frister pr. side. Klik på en opgave i tidslinjen eller fristlisten for at åbne opgavepanelet.
 
-Under **Mulig aflastning** kan den ansvarlige tilbyde opgaven til en kollega. Den faste medarbejder og dernæst en kollega med dokumenteret arbejde af samme type for kunden prioriteres blandt egnede kolleger med tid. Modtageren accepterer på Min dag. Når omfordeling ikke kan løse tidsmanglen, kan den ansvarlige vælge **Godkend ny intern frist**. Åbn opgaven for at se den tidligere dato, den nye dato og den officielle frist.
+## Prioritér en akut opgave
+
+Vælg opgaven under **Akut opgave for i dag**, og gem. Lange navne forkortes i listen. Hold musen over et valg for at se hele teksten. Når du har gemt, kan du se, hvilke opgaver der skubbes, hvor mange timer det koster, og hvilke frister der kommer i fare. Vælg **Ingen** for at ophæve prioriteringen.
+
+Når du venter på en kunde eller en kollega, gemmer du ventestatus og en kort beskrivelse på opgaven. Dagsplanen foreslår så, hvornår du skal følge op, og hvilke andre opgaver du kan gå videre med imens.
+
+## Få hjælp fra en kollega
+
+Under **Mulig aflastning** kan den ansvarlige tilbyde en opgave til en kollega, der har tid. Den faste medarbejder på kunden foreslås først. Derefter kommer kolleger, der tidligere har lavet samme type opgave for kunden. Kollegaen accepterer på **Min dag**.
+
+Kan ingen kollega overtage, kan den ansvarlige vælge **Godkend ny intern frist**. Åbn opgaven for at se den tidligere dato, den nye dato og den officielle frist.
+
+## Tag din kalender med i planen
+
+Åbn **Min profil → Integrationer** og vælg **Forbind Microsoft 365-kalender**. Vælg derefter **Tilbage til dagsplanen**. Øverst kan du se, om kalenderen blev læst, og **Kalendertid** viser, hvor meget tid dine aftaler optager i resten af arbejdsdagen.
+
+- Aftaler, der overlapper, tæller kun én gang.
+- En aftale, der står som ledig eller som arbejde fra et andet sted, optager ingen tid.
+- Kan kalenderen ikke læses, viser dagsplanen et skøn. Brug **Prøv igen** på profilen for at kontrollere forbindelsen.
+- RevisorAI gemmer dit valg af kalender. Tidspunkterne for dine aftaler bruges, når planen beregnes.
+
+Du kan frakoble kalenderen samme sted i profilen.
+
+[Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

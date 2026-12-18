@@ -33,3 +33,5 @@ Eksempel: *2010 Testkunde ApS* har kvartalsmoms. Står **3. kvt.** gult, er moms
 ## Hvis en kunde mangler
 
 Løbende viser kun moms- og bogføringsopgaver, der findes i RevisorAI for det valgte år. Mangler en kunde, så kontrollér **Momsperiode** og **Løbende bogføring** under kundens **Stamdata**.
+
+[Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

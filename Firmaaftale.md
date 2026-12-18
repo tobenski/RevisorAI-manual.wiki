@@ -4,7 +4,7 @@
 
 Databehandleraftalen mellem revisionsfirmaet og Tobenski IT indgås **manuelt uden for RevisorAI**. Tobenski IT sender aftalen med bilag til firmaet, og firmaets bemyndigede person underskriver den. Skriv til [support@revisorai.dk](mailto:support@revisorai.dk), hvis firmaet endnu ikke har modtaget aftalen.
 
-RevisorAI spærrer ikke for noget, mens aftalen indgås. Firmaadministratoren og medarbejderne kan bruge alle funktioner fra første login, også kunder, import, regnskabsprogrammer, SharePoint-arkiv og ChatGPT-forbindelsen.
+RevisorAI spærrer ikke for noget, mens aftalen indgås. Firmaadministratoren og medarbejderne kan bruge alle funktioner fra første login, også kunder, import, regnskabsprogrammer og SharePoint-arkiv.
 
 ## Tidligere accepterede aftaler i appen
 

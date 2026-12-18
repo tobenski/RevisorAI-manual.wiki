@@ -1,59 +1,70 @@
 # RevisorAI · Brugermanual
 
-*Pilotudgave til version 1.0.0*
+*Gælder version 1.0.0*
 
-[Log ind i dit firmas arbejdsområde](https://github.com/tobenski/RevisorAI-manual/wiki/Loginhjaelp) med din Microsoft-arbejdskonto. Vejledningen viser også, hvad du kan gøre, hvis du mangler firmaets link eller får besked om, at din adgang er inaktiv.
+RevisorAI holder styr på firmaets kunder, opgaver og frister. Vejledningerne følger menuen i appen. Står der et ord, du ikke kender, så slå det op i [ordlisten](https://github.com/tobenski/RevisorAI-manual/wiki/Ordliste).
 
-## Firmaets databehandleraftale
+## Kom i gang
 
-Aftalen med Tobenski IT indgås manuelt uden for appen og spærrer ikke for adgang. [Læs mere om firmaaftalen](https://github.com/tobenski/RevisorAI-manual/wiki/Firmaaftale).
+- [Log ind](https://github.com/tobenski/RevisorAI-manual/wiki/Loginhjaelp) · Log ind med din Microsoft-arbejdskonto, og se hvad du gør, hvis du mangler linket eller ikke har adgang.
+- [Ordliste](https://github.com/tobenski/RevisorAI-manual/wiki/Ordliste) · De ord, der går igen i appen, forklaret kort.
 
-## ChatGPT og persondata
+## Dit daglige arbejde
 
-[Se hvad ChatGPT modtager fra RevisorAI](https://github.com/tobenski/RevisorAI-manual/wiki/ChatGPT-og-persondata), og hvordan CPR-numre og følsomme oplysninger holdes ude.
+- [Min dag](https://github.com/tobenski/RevisorAI-manual/wiki/Min-dag) · Dine opgaver, frister og det, der venter på dit svar.
+- [Opgaver](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaver) · Søg og filtrér i firmaets opgaver, og se dem i fristrækkefølge.
+- [Løbende og Kontoroverblik](https://github.com/tobenski/RevisorAI-manual/wiki/Loebende-og-kontoroverblik) · Moms og bogføring for alle kunder i ét skema, overskredne frister og rykkerliste.
+- [Dagsplan](https://github.com/tobenski/RevisorAI-manual/wiki/Dagsplan) · Dagens arbejde lagt ind i din arbejdstid, frister i fare og hjælp fra kolleger.
 
 ## Kunder
 
-[Kundekort](https://github.com/tobenski/RevisorAI-manual/wiki/Kundekort) · Åbn kundens mappe i SharePoint, og registrér kundeopstarten enkeltvis eller alle punkter på én gang.
-
-## Planlægning
-
-[Dagsplan](https://github.com/tobenski/RevisorAI-manual/wiki/Dagsplan) · Se dagens arbejde, næste arbejdsdag, kommende frister og dagens prioritet.
-
-## Import fra CSV
-
-- [Kundeimport](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport) · Opret og opdatér kundekort.
-- [Opgaveimport](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaveimport) · Importér en enkelt opgavetype eller en blandet liste.
-
-## Regnskabsprogrammer
-
-[Fælles login til Dinero og Numina](https://github.com/tobenski/RevisorAI-manual/wiki/Faelles-login) · Tilslut, knyt regnskaber til kunder og frakobl.
-
-## Opgavelisten
-
-[Søg og filtrér i Opgaver](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaver). Se også, hvordan opgaverne sorteres efter frist.
-
-## Løbende og Kontoroverblik
-
-[Følg moms og bogføring for alle kunder, og se overskredne frister, rykkerliste og kunder uden godkendelse](https://github.com/tobenski/RevisorAI-manual/wiki/Loebende-og-kontoroverblik).
+- [Kundekort](https://github.com/tobenski/RevisorAI-manual/wiki/Kundekort) · Kundens stamdata og aftaler, mappe i SharePoint, kundeopstart og ophør.
 
 ## Opgavetyper
 
+Hver opgavetype har sine egne arbejdstrin. Linket nederst i opgavepanelet åbner den rigtige vejledning.
+
+**Løbende opgaver**
+
 - [Bogføring](https://github.com/tobenski/RevisorAI-manual/wiki/Bogfoering)
-- [Acontofakturering](https://github.com/tobenski/RevisorAI-manual/wiki/Acontofakturering)
 - [Moms](https://github.com/tobenski/RevisorAI-manual/wiki/Moms)
-- [Specialopgave](https://github.com/tobenski/RevisorAI-manual/wiki/Specialopgave)
-- [Gennemgang af bogført periode](https://github.com/tobenski/RevisorAI-manual/wiki/Bilagsgennemgang)
+- [Acontofakturering](https://github.com/tobenski/RevisorAI-manual/wiki/Acontofakturering)
+
+**Årsregnskaber**
+
 - [Årsregnskab for selskab](https://github.com/tobenski/RevisorAI-manual/wiki/Selskabsregnskab)
 - [Årsregnskab for andelsboligforening](https://github.com/tobenski/RevisorAI-manual/wiki/Andelsboligregnskab)
 - [Årsregnskab for anden kunde](https://github.com/tobenski/RevisorAI-manual/wiki/AarsregnskabAndenKunde)
+- [Engagementsforespørgsler](https://github.com/tobenski/RevisorAI-manual/wiki/Engagementsforespoergsler) · bankforespørgsler til årsregnskabet
+- [Budgetudkast](https://github.com/tobenski/RevisorAI-manual/wiki/Budgetudkast) · for andelsboligforeninger
+- [Forbrugsregnskab](https://github.com/tobenski/RevisorAI-manual/wiki/Forbrugsregnskab) · for andelsboligforeninger
+
+**Skat**
+
 - [Selvangivelse uden regnskabsopgave](https://github.com/tobenski/RevisorAI-manual/wiki/SelvangivelseUdenRegnskab)
 - [Selvangivelse med særskilt regnskabsopgave](https://github.com/tobenski/RevisorAI-manual/wiki/SelvangivelseMedRegnskab)
 - [Acontoskat](https://github.com/tobenski/RevisorAI-manual/wiki/Acontoskat)
-- [Engagementsforespørgsler](https://github.com/tobenski/RevisorAI-manual/wiki/Engagementsforespoergsler)
-- [Budgetudkast](https://github.com/tobenski/RevisorAI-manual/wiki/Budgetudkast)
-- [Forbrugsregnskab](https://github.com/tobenski/RevisorAI-manual/wiki/Forbrugsregnskab)
+
+**Øvrige opgaver**
+
+- [Gennemgang af bogført periode](https://github.com/tobenski/RevisorAI-manual/wiki/Bilagsgennemgang)
+- [Specialopgave](https://github.com/tobenski/RevisorAI-manual/wiki/Specialopgave)
+
+## For firmaadministratorer og teamledere
+
+- [Kundeimport](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport) · Opret og opdatér mange kundekort på én gang fra en liste.
+- [Opgaveimport](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaveimport) · Indlæs opgaver fra en liste.
+- [Kundeopstart for eksisterende kunder](https://github.com/tobenski/RevisorAI-manual/wiki/Kundekort#eksisterende-kunder-registrér-kundeopstarten-for-alle-på-én-gang) · Registrér kundeopstarten for alle kunder på én gang.
+- [Fælles login til Dinero og Numina](https://github.com/tobenski/RevisorAI-manual/wiki/Faelles-login) · Forbind firmaets regnskabsprogram, og knyt kundernes regnskaber til.
+- [Databehandleraftale](https://github.com/tobenski/RevisorAI-manual/wiki/Firmaaftale) · Aftalen med Tobenski IT indgås uden for appen og spærrer ikke for noget.
+
+## Nyt firma i RevisorAI
+
+Kun til opstart af et nyt revisionsfirma. Vejledningerne er skrevet til firmaets IT-ansvarlige.
+
+- [Tilmeld et revisionsfirma](https://github.com/tobenski/RevisorAI-manual/wiki/Firmatilmelding)
+- [Tilslut firmaets Microsoft 365](https://github.com/tobenski/RevisorAI-manual/wiki/Microsoft-365-tilslutning)
 
 ## Spørgsmål og fejlmeldinger
 
-Skriv til [support@revisorai.dk](mailto:support@revisorai.dk). Angiv funktionen, tidspunktet, hvad du forventede, og hvad der skete. Udelad kundenavne, personnumre, bilag og uredigerede skærmbilleder. Brug samme mailtråd, når du følger op.
+Skriv til [support@revisorai.dk](mailto:support@revisorai.dk). Skriv, hvilken funktion det gælder, hvornår det skete, hvad du forventede, og hvad der skete i stedet. Udelad kundenavne, CPR-numre, bilag og skærmbilleder, der ikke er sløret. Svar i samme mailtråd, når du følger op.

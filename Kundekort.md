@@ -1,5 +1,13 @@
 # Kundekort
 
+Vælg **Kunder** i venstremenuen, og klik på kunden for at åbne kundekortet. En ny kunde opretter du med **+ Ny kunde**. Kundekortet har fem faner:
+
+- **Stamdata**: kundens oplysninger og opgaveaftaler, fx momsperiode, løbende bogføring og årsregnskab. RevisorAI opretter kundens opgaver ud fra aftalerne.
+- **Aktive opgaver**: kundens åbne opgaver.
+- **Kundeopstart**: tjeklisten for en ny kunde. Se nedenfor.
+- **Historik**: hvad der er sket på kunden, og kundens afsluttede opgaver.
+- **Ophør**: slet eller afslut en kunde. Kun for teamledere og administratorer.
+
 ## Kundens mappe i SharePoint
 
 På fanen **Stamdata** åbner linket **Dokumenter** kundens egen mappe i SharePoint i en ny fane. Findes mappen ikke endnu, opretter RevisorAI den automatisk første gang, du klikker. For en kunde, som firmaet har afvist, oprettes ingen mappe. Mappen hedder kundenummer og navn, fx *472 - Svendsens El A-S*. Tegn, som SharePoint ikke tillader i mappenavne, fx `/`, bliver erstattet med en bindestreg, og et punktum til sidst udelades. Kundens navn i RevisorAI bevares, som det er skrevet.

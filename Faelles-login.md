@@ -22,3 +22,5 @@ Kundetilknytningerne bevares, men opslag virker først igen, når et login er ti
 
 - **"Den fælles adgang skal kontrolleres eller tilsluttes igen"**: Leverandøren har afvist adgangen. Vælg **Tilslut … igen** under Fælles login.
 - **Fanen Fælles login mangler**: Kun teamledere og firmaadministratorer har adgang.
+
+[Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

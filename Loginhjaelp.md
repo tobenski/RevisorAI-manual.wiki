@@ -1,10 +1,10 @@
 # Log ind i dit firmas arbejdsområde
 
-*Pilotudgave til version 1.0.0 · For medarbejdere og firmaadministratorer*
+*Gælder version 1.0.0 · For medarbejdere og firmaadministratorer*
 
 1. Åbn det RevisorAI-link, du har fået af dit revisionsfirma. Mangler du linket, så bed firmaadministratoren om det.
 2. Vælg **Log ind med Microsoft 365**. Brug den arbejdskonto, som firmaadministratoren har givet adgang. Hvis Microsoft viser flere konti, så vælg den, der hører til revisionsfirmaet.
-3. Når **Min dag** åbner, kontrollér firmanavnet og dit eget navn. Her ser du dine opgaver. Under **Firmaets opgaver** kan du også finde kollegers opgaver.
+3. Når **Min dag** åbner, kontrollér firmanavnet og dit eget navn. Her ser du dine egne opgaver. Under **Opgaver** i venstremenuen finder du også kollegernes opgaver. Læs mere om [Min dag](https://github.com/tobenski/RevisorAI-manual/wiki/Min-dag).
 
 ## Hvis du får beskeden »Du har ingen aktiv adgang til dette firma«
 

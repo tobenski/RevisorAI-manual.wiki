@@ -25,3 +25,5 @@ Når firmaet er klar, modtager den udpegede firmaadministrator et loginlink. Eft
 - Blev tilslutningen afbrudt hos Microsoft, åbn opsætningsmailen igen. Viser RevisorAI, at linket er udløbet eller ugyldigt, start igen fra [firmatilmeldingen](https://login.revisorai.dk/tilmeld).
 - Er firmaet klar, men loginmailen mangler, åbn opsætningslinket igen. Brug **Prøv leveringen igen**, hvis knappen vises.
 - Har du modtaget loginlinket, men kommer ikke ind, følg [loginhjælpen](https://github.com/tobenski/RevisorAI-manual/wiki/Loginhjaelp). Ved fortsatte problemer kan du skrive til support@revisorai.dk med skærmens besked og tidspunktet. Hold personlige bekræftelses- og opsætningslinks ude af fejlmeldingen.
+
+[Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

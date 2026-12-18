@@ -1,16 +1,20 @@
 # Selvangivelse uden regnskabsopgave
 
+Brug opgaven, når firmaet kun laver personens selvangivelse, fx for en privatperson eller en solcellekunde, og der ikke er et regnskab, som selvangivelsen bygger på. Har personen en virksomhed, som firmaet også laver regnskab for, så brug [Selvangivelse med særskilt regnskabsopgave](https://github.com/tobenski/RevisorAI-manual/wiki/SelvangivelseMedRegnskab).
+
+## Registrér arbejdstrinene
+
 Åbn **Opgaver** og vælg blyanten ved opgaven. På fanen **Arbejdstrin** kan den opgaveansvarlige eller en teamleder vælge udførelsesdato og **Markér udført** på hver række. Fra **Trinoversigt** på listen registrerer trinnets knap dags dato. Knapperne hedder **Afklaret** (årets omfang), **Indberettet**, **Kontrolleret**, **Underskrevet** og **Afklaret** (fakturering). Klik på datoen for at rette den eller vælge **Ikke færdig alligevel**.
 
 Registrér **Årets omfang**, **Selvangivet**, **Årsopgørelse kontrolleret**, **Indkomst- og formueopgørelse underskrevet** og **Fakturering afklaret** på personens egen opgave. Trinnet for indkomst- og formueopgørelsen vises kun, når det er valgt på kundens stamdata (**Skal vi udarbejde en indkomst- og formueopgørelse (DPR)?**). **Formalia** vises, når kontrollen hører til denne opgave. Brug **Ikke relevant**, hvis en opgørelse ikke er aftalt.
 
-På et udført trin kan du vælge **Gem dato** eller **Genåbn trin**. Vælg **Ikke relevant** for at fravælge et åbent trin. Et tilbagevendende fravalg følger serien. **Gør relevant igen** ophæver fravalget.
+På et udført trin kan du vælge **Gem dato** eller **Genåbn trin**. Vælg **Ikke relevant** for at fravælge et åbent trin. Et fravalg gælder også for de kommende perioder af opgaven. **Gør relevant igen** ophæver fravalget.
 
-Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave**. Hvis opgaven eller din kompetence kræver en anden godkender, skifter status til **Til godkendelse**. Kollegaen kan gennemgå registreringerne og vælge **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
+Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave**. Skal opgaven godkendes af en kollega, fx fordi du ikke selv må afslutte denne type opgave, skifter status i stedet til **Til godkendelse**. Kollegaen gennemgår registreringerne og vælger **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
 
 ## Supplerende oplysninger på arbejdssiden
 
-Fra **Stamdata** kan du vælge **Åbn opgavens arbejdsside**. Her kan du gemme supplerende oplysninger og dokumentation. De er valgfrie for registrering og lukning via **Arbejdstrin**.
+Fra **Stamdata** kan du vælge **Åbn opgavens arbejdsside**. Her kan du gemme supplerende oplysninger og dokumentation. Det er frivilligt: du kan registrere trinene og lukke opgaven uden at bruge arbejdssiden.
 
 Brug typen til en person, hvor firmaets aftale alene omfatter selvangivelsen, fx en privatperson eller solcellekunde uden særskilt regnskabsopgave. Der må kun være én behandlet skatteopgave pr. person og indkomstår. På en selvstændig skatteopgave gennemgår du også formaliapunkterne og gemmer grundlag for kontrollen eller begrundelsen for et fravalg.
 
@@ -27,3 +31,5 @@ En kunde med en selvangivelsesaftale uden særskilt regnskab kan få indberetnin
 På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
 
 **Frist.** Selvangivelsen får automatisk en officiel frist året efter indkomståret: 1. juli for en kunde med typen **Personlig virksomhed** og ellers 1. maj. Falder datoen i en weekend eller på en helligdag, flyttes den til næste arbejdsdag. Du kan rette fristen under **Stamdata**.
+
+[Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

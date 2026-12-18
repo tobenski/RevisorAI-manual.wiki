@@ -1,4 +1,4 @@
-*Klargjort til piloten. Brug vejledningen, når dit firmas Administration viser fanen Import.*
+# Opgaveimport
 
 Som firmaadministrator åbner du **Administration → Import → Opgaver**. Brug én CSV-række pr. selvstændig opgave. Kunden skal allerede findes i firmaet. Ved opstart kan du først bruge [kundeimporten](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport).
 

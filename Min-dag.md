@@ -1,0 +1,35 @@
+# Min dag
+
+**Min dag** er det første, du ser, når du logger ind. Siden samler dine egne opgaver og det, der venter på dig. Du kommer tilbage hertil ved at vælge **Min dag** eller RevisorAI-logoet øverst i venstremenuen.
+
+## Tallene øverst
+
+- **Overskredne frister**: dine opgaver, hvor fristen er passeret.
+- **Kommende syv dage**: dine opgaver med frist i dag eller de næste seks dage.
+- **Afventer dit svar**: rapporter til din godkendelse, opgaver en kollega har tilbudt dig, og opfølgning på opgaver, du har afsluttet.
+
+Klik på et tal for at gå direkte til listen.
+
+## Mine opgaver
+
+Listen viser dine åbne opgaver, delt i **Overskredne**, **Næste 7 dage** og **Senere og uden frist**. Har en opgave både en intern og en officiel frist, bruges den tidligste. Ud for hver opgave står fristens type og dato. På fristdagen står **(I dag)** under datoen, og efter fristen står **(Overskredet)**.
+
+Klik på en opgave for at åbne opgavepanelet, hvor du registrerer arbejdet. Se vejledningen til [den enkelte opgavetype](https://github.com/tobenski/RevisorAI-manual/wiki#opgavetyper).
+
+## Afventer dit svar
+
+Her står det, som en kollega venter på, at du tager stilling til:
+
+- **Rapporter til din godkendelse**: opgaver, der står **Til godkendelse**, og som du skal godkende.
+- **Tilbudte overdragelser**: opgaver, en kollega har tilbudt dig. Åbn opgaven og vælg **Acceptér overdragelse** eller **Afvis overdragelse**.
+- **Opfølgning på dine afsluttede opgaver**: en opfølgningsopgave, som en kollega har oprettet på en opgave, du har afsluttet, fx fordi der er kommet nyt materiale.
+
+## Officielle frister og dagens prioritering
+
+**Officielle frister** viser de officielle frister for dine opgaver de næste 30 dage, den nærmeste først. **Dagens prioritering** viser et kort uddrag af din [dagsplan](https://github.com/tobenski/RevisorAI-manual/wiki/Dagsplan).
+
+## Få mere plads
+
+Vælg **Minimer menu** ved RevisorAI-logoet, så venstremenuen kun viser ikoner. Hold musen over et ikon for at se navnet. Vælg **Udvid menu** for at få navnene tilbage. Browseren husker dit valg.
+
+[Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

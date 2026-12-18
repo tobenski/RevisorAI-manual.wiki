@@ -1,4 +1,4 @@
-*Klargjort til piloten. Brug vejledningen, når dit firmas Administration viser fanen Import.*
+# Kundeimport
 
 Som firmaadministrator kan du importere nye kunder og opdatere eksisterende kundekort under **Administration → Import → Kunder**. Du kan importere kundelisten først og opgaverne bagefter.
 
@@ -30,7 +30,7 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 | 8. Balancedato | Regnskabsårets sidste dag, fx 30/06 eller 31/12. |
 | 9. Momsperiode | Ingen moms, måned, kvartal eller halvår. |
 | 10. Løbende bogføring | Ingen bogføring, bogfører selv, ugentlig, månedlig, kvartalsvis, halvårlig eller årlig. |
-| 11. Regnskabsprogram | Programmets navn. En eventuel API-tilslutning foretages særskilt. |
+| 11. Regnskabsprogram | Programmets navn. En direkte forbindelse til programmet opretter du bagefter under **Administration → Fælles login**. |
 | 12. Vi laver regnskab | Ja/nej til, om revisionsfirmaet udarbejder årsregnskabet. |
 | 13. Acontofakturering | Ingen, månedlig, kvartalsvis eller halvårlig. |
 | 14. Note om kunden | Praktisk besked, fx hvordan kunden afleverer bilag. |
@@ -60,7 +60,7 @@ Mange kundelister angiver den ansvarlige med initialer, fx `KPR`. Som firmaadmin
 - Et kundenummer må kun optræde én gang pr. fil. Bevar foranstillede nuller, og kontrollér nummeret mod kundelisten.
 - Kontrollér kundetypen, når du medtager opgaveaftaler. Angiv fx *Selskab* for koncernrolle og *Andelsboligforening* for forbrugsopgørelse. Tilknyt erklæringstypen sammen med et eventuelt startår.
 - Ægtefællens nummer skal tilhøre en eksisterende kunde. Ved opstart kan du importere begge kundekort først og derefter genimportere med tilknytningen.
-- En beskyttet kundetype kræver den sædvanlige gennemgang på kundekortet. En API-forbindelse administreres under **Fælles login**.
+- En beskyttet kundetype kræver den sædvanlige gennemgang på kundekortet. En direkte forbindelse til kundens regnskabsprogram opretter du under **Administration → Fælles login**.
 
 Kundegodkendelsen registreres særskilt. Er kunderne eksisterende kunder, kan firmaadministratoren bagefter registrere kundeopstarten for dem alle under **Administration → Kundeopstart**, se [Kundekort](https://github.com/tobenski/RevisorAI-manual/wiki/Kundekort). Importen opretter ingen *Kundeoprettelse*-opgave. Opgaveaftaler på kundekortet kan udløse firmaets almindelige opgaver.
 

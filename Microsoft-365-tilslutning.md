@@ -50,3 +50,5 @@ Log ind som **firmaadministrator i RevisorAI**. Åbn derefter `/admin/arkiv` på
 Hvis fejlen gentager sig, eller en adgangsændring bliver ved med at stå i kø, så skriv til support@revisorai.dk med firmaadressen, tidspunktet og statusbeskeden. Udelad personlige opsætningslinks og kundeoplysninger.
 
 [Tilbage til firmatilmeldingen](https://github.com/tobenski/RevisorAI-manual/wiki/Firmatilmelding) · [Microsoft om administratorsamtykke](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent) · [Microsoft om adgang til et SharePoint-websted](https://learn.microsoft.com/en-us/graph/api/site-post-permissions)
+
+[Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

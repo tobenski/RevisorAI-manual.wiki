@@ -4,7 +4,7 @@ Brug opgaven, når en kunde bestiller en særskilt gennemgang af bogføring, der
 
 ## Opret en enkeltstående gennemgang
 
-Vælg **Opgaver → Opret opgave → Gennemgang af bogført periode**. Vælg kunde, opgaveansvarlig og forventet tidsforbrug. Angiv den første og sidste dato i bogføringen under **Periode fra** og **Periode til**. Datoerne kan gå på tværs af måneder og år. Hvis du lader **Tidligste startdato** stå tom, bruger opgaven første hverdag efter perioden. Vælg intern frist for arbejdet. Før der er registreret periodespecifikt arbejde, kan du rette datointervallet med **Ret opgaveperiode** under **Stamdata**.
+Vælg **Opgaver → Opret opgave → Gennemgang af bogført periode**. Vælg kunde, opgaveansvarlig og forventet tidsforbrug. Angiv den første og sidste dato i bogføringen under **Periode fra** og **Periode til**. Datoerne kan gå på tværs af måneder og år. Hvis du lader **Tidligste startdato** stå tom, bruger opgaven første hverdag efter perioden. Vælg intern frist for arbejdet. Før der er registreret arbejde på perioden, kan du rette datointervallet med **Ret opgaveperiode** under **Stamdata**.
 
 Klik på opgavenavnet eller blyanten **Rediger opgave** i opgavelisten. Under **Stamdata** kan du se kunde, ansvarlig, periode, tidligste start, intern frist, forventet tidsforbrug, status og resttid. Den ansvarlige eller en teamleder kan rette intern frist og estimat med blyanterne. Skriv aftaler eller spørgsmål i **Note for denne periode**, og vælg **Gem note**.
 
@@ -23,8 +23,10 @@ Når alle fire trin er udført eller sat til **Ikke relevant**, afsluttes opgave
 
 ## Dokumentér bilag, afstemninger og konklusion
 
-Åbn gennemgangen fra **Min dag** for at dokumentere dit arbejde. Vil du gemme din konklusion på opgaven, skriver du den i **Konklusion** og vælger **Gem konklusion**. Brug derefter **Konklusion afleveret**, når kunden har fået den. Under **Bilagsudvælgelse** godkender du gennemgangens start, skæringsdato, kilde, omfang og væsentlighed. Registrér udtagne bilag med postering, bilagsversion, årsag til udtagelsen, kontrol og resultat. En tilsluttet ChatGPT kan foreslå grænse og bilag. Medarbejderen vurderer forslagene på opgaven.
+Åbn gennemgangen fra **Min dag** for at dokumentere dit arbejde. Vil du gemme din konklusion på opgaven, skriver du den i **Konklusion** og vælger **Gem konklusion**. Brug derefter **Konklusion afleveret**, når kunden har fået den. Under **Bilagsudvælgelse** godkender du gennemgangens start, skæringsdato, kilde, omfang og væsentlighed. Registrér udtagne bilag med postering, bilagsversion, årsag til udtagelsen, kontrol og resultat.
 
 Under **Afstemninger for perioden** kan du dokumentere bank, moms og løn med kontrolark og konklusion. Brug **Afventer** ved manglende materiale eller **Ingen løn** med begrundelse, hvis det gælder perioden. Under **Konteringsforslag og kladder** kan du følge forslag frem til faktisk bogføring. Markér rettelsen **Bogført** med en posteringsreference eller **Afvist** med en begrundelse. Du vælger, hvilke arbejdspapirer og konklusioner gennemgangen kræver.
 
 Kommer der senere nyt materiale, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
+
+[Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

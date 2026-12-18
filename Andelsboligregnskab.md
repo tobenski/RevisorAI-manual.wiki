@@ -2,7 +2,7 @@
 
 Åbn **Opgaver** og klik på opgavens navn eller blyanten **Rediger opgave**. I **Stamdata** ser du kunde, opgaveansvarlig, regnskabsår, balancedag, tidligste start og frister. Brug blyanten ved **Intern frist** eller **Forventet tidsforbrug** for at rette værdien. Ved et tilbagevendende regnskab videreføres en rettet intern frist som antal kalenderdage efter periodeslut. Den officielle frist bekræftes for det enkelte år.
 
-Ved balancedag 31. marts 2027 viser **Regnskabsår** **2026/2027**. Ved balancedag 31. december 2027 vises **2027**. På en urørt aftaleopgave kan den opgaveansvarlige eller en teamleder vælge blyanten ved **Regnskabsår** under **Stamdata**. Angiv **Slutår**, fx 2027, og vælg **Gem regnskabsår**. Kontrollér den nye balancedag og eventuelle manuelt rettede frister. Tilknyttede opgaver som budgetudkast og forbrugsregnskab følger med, når de også kan flyttes.
+Ved balancedag 31. marts 2027 viser **Regnskabsår** **2026/2027**. Ved balancedag 31. december 2027 vises **2027**. Er opgaven oprettet ud fra kundens aftale, og er der endnu ikke registreret arbejde på den, kan den opgaveansvarlige eller en teamleder rette regnskabsåret med blyanten ved **Regnskabsår** under **Stamdata**. Angiv **Slutår**, fx 2027, og vælg **Gem regnskabsår**. Kontrollér den nye balancedag og eventuelle manuelt rettede frister. Tilknyttede opgaver som budgetudkast og forbrugsregnskab følger med, når de også kan flyttes.
 
 **Note for denne periode** bliver på årets opgave. Skriv tilbagevendende instrukser i **Fast note til kommende perioder** og vælg **Gem noter**. **Historik** viser registreringerne og ændringerne.
 
@@ -36,9 +36,9 @@ På kundens stamdata vælger du regnskab, balancedag og eventuelt budget og forb
 
 Åbn **Afsnit på årsopgaven** på arbejdssiden. Brug **Gå til et arbejdstrin** for at finde et bestemt punkt. Under **Formalia** gennemgår du kundevurdering, aftalebrev, ID, LassoX, Creditro, bogføringsprocedure, ejerbog, vedtægter og stiftelsesdokument. Registrér kontrolgrundlag eller begrund **Ikke relevant**, hvor det er muligt. Under **Bilag og arbejdsgrundlag** kan du vise den anvendte bilagsversion ved siden af opgaven.
 
-1. Registrér balancedag og versionsbundne specifikationer under **Årsafstemninger**. Afstem primo og ultimo pr. konto, forklar differencer, og dokumentér væsentlige udsving. Ved periodisering, anlæg og afgang kan du dokumentere beregninger og følge kladder frem til bogføringen.
+1. Under **Årsafstemninger** registrerer du balancedagen og de specifikationer, du har brugt, med deres version. Afstem primo og ultimo pr. konto, forklar differencer, og dokumentér væsentlige udsving. Ved periodisering, anlæg og afgang kan du dokumentere beregninger og følge kladder frem til bogføringen.
 2. Under **Kontotilknytning** gennemgår du forslag til IT-revisor-konti. Kontrollér fordelingen, frigiv **Saldobalance til IT-revisor**, hent CSV-filen og indlæs den uden automatisk moms. Ændringer i afstemningerne kræver en ny kontrol og eksport.
-3. Under **Årets skatteark** vælger du en arkiveret skabelon eller sidste års afsluttede Excel-version. Gennemgå primo, årets reguleringer og kontrolbeløb, genberegn i Excel, arkivér og kontrollér den endelige version. Hvis ChatGPT har foreslået reguleringer, registrerer du din egen vurdering. 
+3. Under **Årets skatteark** vælger du en arkiveret skabelon eller sidste års afsluttede Excel-version. Gennemgå primo, årets reguleringer og kontrolbeløb, genberegn i Excel, arkivér og kontrollér den endelige version. 
 4. Under **Eksterne godkendelser** registrerer du teamlederens og kundens faktiske godkendelser med person, dato, dokument og version. Hvis opgaven har en tilknyttet bankforespørgsel, åbner du den fra årsopgaven og følger svarene pr. bank.
 
 ## Andelsværdi, nøgletal og generalforsamling
@@ -52,3 +52,5 @@ På arbejdssiden kan du registrere status og resttid, dokumentere fund med refer
 Kommer der nyt materiale efter lukning, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
 
 **Frist.** Et nyt andelsboligregnskab får en foreløbig intern frist 3 måneder efter balancedagen, fx 31. marts ved kalenderår. Når generalforsamlingens dato registreres, bliver fristen som standard 4 uger (28 dage) før mødet. Antallet af dage kan rettes i feltet **Dage fra regnskabsfrist til mødet**.
+
+[Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

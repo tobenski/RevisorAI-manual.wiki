@@ -4,7 +4,7 @@
 
 ## Planlæg perioden
 
-Under **Kunder → Stamdata → Opgaveaftaler → Løbende bogføring** vælger du frekvens og gemmer kundeaftalen. Vælg en aktiv kundeansvarlig, så opgaverne kan oprettes. Vælg **Bogfører selv**, når kunden selv fører bøgerne. Så kan gennemgangen indgå på moms- eller årsopgaven. Du kan også vælge **Opgaver → Opret opgave** og oprette en enkelt bogføringsopgave eller en manuel serie.
+Under **Kunder → Stamdata → Opgaveaftaler → Løbende bogføring** vælger du frekvens og gemmer kundeaftalen. Vælg en aktiv kundeansvarlig, så opgaverne kan oprettes. Vælg **Bogfører selv**, når kunden selv fører bøgerne. Så oprettes der ingen bogføringsopgaver, og en eventuel gennemgang af kundens bogføring kan i stedet registreres på moms- eller årsopgaven. Du kan også vælge **Opgaver → Opret opgave** og oprette en enkelt bogføringsopgave eller en manuel serie.
 
 | Frekvens | Tidligste start | Intern standardfrist |
 | --- | --- | --- |
@@ -14,9 +14,9 @@ Under **Kunder → Stamdata → Opgaveaftaler → Løbende bogføring** vælger 
 
 For **Uge 49 - 2026** viser opgaven mandag den 7. december som tidligste start og tirsdag den 8. december som intern frist. Året 2026 har start den 4. januar 2027 og intern frist den 1. februar.
 
-På **Stamdata** ser du den opgaveansvarlige, estimatet, status og resttid. Blyanten ved **Frekvens** åbner kundeaftalen. På en manuel serie kommer frekvensen fra oprettelsen. Den ansvarlige eller en teamleder kan bruge blyanten ved **Forventet tidsforbrug** og gemme timer og minutter. Før start følger den urørte resttid estimatet. Under arbejdet kan resttiden justeres særskilt på arbejdssiden.
+På **Stamdata** ser du den opgaveansvarlige, estimatet, status og resttid. Blyanten ved **Frekvens** åbner kundeaftalen. Er opgaven oprettet manuelt, kommer frekvensen fra oprettelsen. Den ansvarlige eller en teamleder kan bruge blyanten ved **Forventet tidsforbrug** og gemme timer og minutter. Indtil arbejdet går i gang, er resttiden den samme som det forventede tidsforbrug. Under arbejdet kan du rette resttiden særskilt på arbejdssiden.
 
-Brug blyanten ved **Intern frist** og vælg **Gem intern frist**. Nye perioder bruger samme antal kalenderdage efter periodeslut, dog tidligst startdatoen. På en manuel serie uden periodeslut regnes afstanden fra startdatoen. Allerede oprettede perioder beholder deres frist. Brug **Ret opgaveperiode** på en aftaleopgave, hvis selve perioden er forkert, og der endnu ikke er registreret periodespecifikt arbejde.
+Brug blyanten ved **Intern frist** og vælg **Gem intern frist**. Nye perioder bruger samme antal kalenderdage efter periodeslut, dog tidligst startdatoen. På en manuelt oprettet opgave uden periodeslut regnes afstanden fra startdatoen. Allerede oprettede perioder beholder deres frist. Brug **Ret opgaveperiode** på en opgave fra kundens aftale, hvis selve perioden er forkert, og der endnu ikke er registreret arbejde på perioden.
 
 ## Registrér de fire arbejdstrin
 
@@ -29,7 +29,7 @@ Brug blyanten ved **Intern frist** og vælg **Gem intern frist**. Nye perioder b
 
 I opgavelisten kan du bruge **Næste skridt** eller åbne **Trinoversigt** og klikke på trinnets knap: **Modtaget**, **Bogført**, **Afstemt** eller **Faktureret**. Dagens dato erstatter knappen. Klik på datoen i **Trinoversigt** for at rette den i en lille boks: vælg en ny dato og **Gem dato**, eller vælg **Ikke færdig alligevel** for at genåbne trinnet. Hvis du fx bogførte i går, åbner du **Arbejdstrin**, vælger gårsdagens **Udførelsesdato** og trykker **Markér udført**. På en åben periode kan du rette en registrering med **Gem dato** eller **Genåbn trin**. Tjek kundegodkendelse og tidligste start, hvis arbejdet endnu ikke kan registreres.
 
-Vælg **Ikke relevant** i opgavepanelet, når et trin skal udgå fra denne periode og frem. Det gælder også allerede oprettede, åbne perioder i samme serie. En udførelsesdato, som en kollega allerede har registreret i en senere periode, bevares. Vælg **Gør relevant igen** for at genoptage trinnet. Fra en afsluttet periode kan du vælge **Gør relevant fra næste periode**.
+Vælg **Ikke relevant** i opgavepanelet, når et trin skal udgå fra denne periode og frem. Det gælder også de kommende perioder, der allerede er oprettet. En udførelsesdato, som en kollega allerede har registreret i en senere periode, bevares. Vælg **Gør relevant igen** for at genoptage trinnet. Fra en afsluttet periode kan du vælge **Gør relevant fra næste periode**.
 
 ## Skriv en note ét sted eller tag den med videre
 
@@ -45,4 +45,6 @@ Her kan du også dokumentere periodisering, afskrivninger og afgang samt gennemg
 
 Perioden afsluttes automatisk, så snart alle fire trin er udført eller sat til **Ikke relevant**. Resttiden bliver nul. Du finder registreringerne under **Kunder → Historik → Afsluttede opgaver**. På opgavens egen **Historik** kan du se, hvem der registrerede ændringerne.
 
-En løbende bogføringsserie åbner næste periode ved afslutning eller senest på den nye periodes tidligste startdato, selv om forrige periode stadig er åben. **Overblik → Kapacitetsplan** medregner resttid på oprettede opgaver og forventet tidsforbrug på kommende perioder. Er alle fire trin fravalgt, har fremtidige perioder intet kapacitetsbehov.
+Næste bogføringsperiode oprettes, når den forrige afsluttes, eller senest på den nye periodes tidligste startdato. Den kommer altså også, selv om den forrige periode stadig er åben. **Overblik → Kapacitetsplan** medregner resttid på oprettede opgaver og forventet tidsforbrug på kommende perioder. Er alle fire trin fravalgt, har fremtidige perioder intet kapacitetsbehov.
+
+[Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)
