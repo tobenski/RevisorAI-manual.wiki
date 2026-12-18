@@ -12,6 +12,6 @@ Har firmaet tidligere accepteret en aftale i RevisorAI, kan en aktiv firmaadmini
 
 ## Udlevering og firmaophør
 
-En aktiv firmaadministrator kan bestille samlet eksport og firmaophør under **Eksport og firmaophør** i menuen, uanset om aftalen er accepteret i appen.
+Ønsker firmaet at få udleveret sine data eller at stoppe med RevisorAI, så skriv til [support@revisorai.dk](mailto:support@revisorai.dk). Det gælder, uanset om aftalen er accepteret i appen.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

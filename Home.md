@@ -7,6 +7,8 @@ RevisorAI holder styr på firmaets kunder, opgaver og frister. Vejledningerne f�
 ## Kom i gang
 
 - [Log ind](https://github.com/tobenski/RevisorAI-manual/wiki/Loginhjaelp) · Log ind med din Microsoft-arbejdskonto, og se hvad du gør, hvis du mangler linket eller ikke har adgang.
+- [Arbejdstid og fravær](https://github.com/tobenski/RevisorAI-manual/wiki/Arbejdstid-og-fravaer) · Angiv din arbejdsuge, så planerne regner med den rigtige tid. Her registrerer du også fridage og ferie.
+- [Min profil](https://github.com/tobenski/RevisorAI-manual/wiki/Min-profil) · Tema, kalender og dine oplysninger.
 - [Ordliste](https://github.com/tobenski/RevisorAI-manual/wiki/Ordliste) · De ord, der går igen i appen, forklaret kort.
 
 ## Dit daglige arbejde
@@ -15,6 +17,8 @@ RevisorAI holder styr på firmaets kunder, opgaver og frister. Vejledningerne f�
 - [Opgaver](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaver) · Søg og filtrér i firmaets opgaver, og se dem i fristrækkefølge.
 - [Løbende og Kontoroverblik](https://github.com/tobenski/RevisorAI-manual/wiki/Loebende-og-kontoroverblik) · Moms og bogføring for alle kunder i ét skema, overskredne frister og rykkerliste.
 - [Dagsplan](https://github.com/tobenski/RevisorAI-manual/wiki/Dagsplan) · Dagens arbejde lagt ind i din arbejdstid, frister i fare og hjælp fra kolleger.
+- [Overblik](https://github.com/tobenski/RevisorAI-manual/wiki/Overblik) · Kapacitetsplan for teamet og chefoverblik.
+- [Firmainstrukser](https://github.com/tobenski/RevisorAI-manual/wiki/Firmainstrukser) · Firmaets og kundernes faste anvisninger til arbejdet.
 
 ## Kunder
 
@@ -52,10 +56,13 @@ Hver opgavetype har sine egne arbejdstrin. Linket nederst i opgavepanelet åbner
 
 ## For firmaadministratorer og teamledere
 
+- [Administration](https://github.com/tobenski/RevisorAI-manual/wiki/Administration) · Oversigt over fanerne, firmaets stamdata, lukkedage, opgaveskabeloner og hvem der må afslutte hvad.
+- [Brugere og adgang](https://github.com/tobenski/RevisorAI-manual/wiki/Brugere-og-adgang) · Giv medarbejdere adgang, og vælg deres roller.
 - [Kundeimport](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport) · Opret og opdatér mange kundekort på én gang fra en liste.
 - [Opgaveimport](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaveimport) · Indlæs opgaver fra en liste.
 - [Kundeopstart for eksisterende kunder](https://github.com/tobenski/RevisorAI-manual/wiki/Kundekort#eksisterende-kunder-registrér-kundeopstarten-for-alle-på-én-gang) · Registrér kundeopstarten for alle kunder på én gang.
 - [Fælles login til Dinero og Numina](https://github.com/tobenski/RevisorAI-manual/wiki/Faelles-login) · Forbind firmaets regnskabsprogram, og knyt kundernes regnskaber til.
+- [Persondatasager](https://github.com/tobenski/RevisorAI-manual/wiki/Persondatasager) · Behandl en anmodning om indsigt eller sletning.
 - [Databehandleraftale](https://github.com/tobenski/RevisorAI-manual/wiki/Firmaaftale) · Aftalen med Tobenski IT indgås uden for appen og spærrer ikke for noget.
 
 ## Nyt firma i RevisorAI
