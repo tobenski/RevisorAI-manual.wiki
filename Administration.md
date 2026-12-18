@@ -4,13 +4,13 @@ Vælg **Administration** i venstremenuen. Hvilke faner du ser, afhænger af din 
 
 | Fane | Hvem ser den? | Hvad bruges den til? |
 | --- | --- | --- |
-| **Fælles login** | Teamledere og firmaadministratorer | Forbind Dinero eller Numina. Se [Fælles login](https://github.com/tobenski/RevisorAI-manual/wiki/Faelles-login). |
+| **Fælles login** | Teamledere og firmaadministratorer | Forbind Dinero eller Numina. Se [Fælles login](https://github.com/tobenski/RevisorAI-manual/wiki/Fælles-login-til-Dinero-og-Numina). |
 | **Brugere og adgang** | Firmaadministratorer | Giv medarbejdere adgang, og vælg deres roller. Se [Brugere og adgang](https://github.com/tobenski/RevisorAI-manual/wiki/Brugere-og-adgang). |
 | **Stamdata** | Firmaadministratorer | Firmanavnet i menuen. Se nedenfor. |
 | **Import** | Firmaadministratorer | Indlæs kunder og opgaver fra en liste. Se [Kundeimport](https://github.com/tobenski/RevisorAI-manual/wiki/Kundeimport) og [Opgaveimport](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaveimport). |
 | **Kundeopstart** | Firmaadministratorer | Registrér kundeopstarten for eksisterende kunder på én gang. Se [Kundekort](https://github.com/tobenski/RevisorAI-manual/wiki/Kundekort#eksisterende-kunder-registrér-kundeopstarten-for-alle-på-én-gang). |
 | **Firmaets lukkedage** | Teamledere og firmaadministratorer | Dage, hvor hele firmaet holder lukket. Se nedenfor. |
-| **Arbejdstid og fravær** | Teamledere | Kollegers arbejdsuge og fravær. Se [Arbejdstid og fravær](https://github.com/tobenski/RevisorAI-manual/wiki/Arbejdstid-og-fravaer). |
+| **Arbejdstid og fravær** | Teamledere | Kollegers arbejdsuge og fravær. Se [Arbejdstid og fravær](https://github.com/tobenski/RevisorAI-manual/wiki/Arbejdstid-og-fravær). |
 | **Opgaver** | Teamledere, underskrivende revisorer og firmaadministratorer | Fælles opgaveskabeloner, og hvem der selv må afslutte hvilke opgavetyper. Se nedenfor. |
 | **Persondatasager** | Firmaadministratorer | Anmodninger om indsigt eller sletning. Se [Persondatasager](https://github.com/tobenski/RevisorAI-manual/wiki/Persondatasager). |
 

@@ -23,7 +23,7 @@ Skemaet har én række pr. medarbejder og én kolonne pr. uge. Tallet i hver bok
 | Gul | Højst 10 % af tiden er ledig. |
 | Grøn | Der er ledig tid. |
 
-Klik på en boks for at se ugens opgaver og frister for medarbejderen. Står der **Arbejdsuge mangler** under et navn, har medarbejderen ingen arbejdsuge, og planen regner med nul timer. Se [Arbejdstid og fravær](https://github.com/tobenski/RevisorAI-manual/wiki/Arbejdstid-og-fravaer).
+Klik på en boks for at se ugens opgaver og frister for medarbejderen. Står der **Arbejdsuge mangler** under et navn, har medarbejderen ingen arbejdsuge, og planen regner med nul timer. Se [Arbejdstid og fravær](https://github.com/tobenski/RevisorAI-manual/wiki/Arbejdstid-og-fravær).
 
 Planen medregner både oprettede opgaver og kommende perioder, der endnu ikke er oprettet. De står med **(forventet)** efter navnet.
 

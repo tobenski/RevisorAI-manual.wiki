@@ -18,12 +18,12 @@ Firmaadministratoren vælger firmaadressen og bekræfter sin arbejdsmail. Firmae
 
 Følg [Tilslut firmaets Microsoft 365 til RevisorAI](https://github.com/tobenski/RevisorAI-manual/wiki/Microsoft-365-tilslutning). Vejledningen beskriver de to trin, hvilke rettigheder administratorerne skal have, og hvordan SharePoint-opgaven overdrages til en kollega.
 
-Når firmaet er klar, modtager den udpegede firmaadministrator et loginlink. Efter første login kan administratoren tage arbejdsområdet i brug med det samme. [Databehandleraftalen](https://github.com/tobenski/RevisorAI-manual/wiki/Firmaaftale) indgås manuelt med Tobenski IT.
+Når firmaet er klar, modtager den udpegede firmaadministrator et loginlink. Efter første login kan administratoren tage arbejdsområdet i brug med det samme. [Databehandleraftalen](https://github.com/tobenski/RevisorAI-manual/wiki/Databehandleraftale) indgås manuelt med Tobenski IT.
 
 ## Hvis du går i stå
 
 - Blev tilslutningen afbrudt hos Microsoft, åbn opsætningsmailen igen. Viser RevisorAI, at linket er udløbet eller ugyldigt, start igen fra [firmatilmeldingen](https://login.revisorai.dk/tilmeld).
 - Er firmaet klar, men loginmailen mangler, åbn opsætningslinket igen. Brug **Prøv leveringen igen**, hvis knappen vises.
-- Har du modtaget loginlinket, men kommer ikke ind, følg [loginhjælpen](https://github.com/tobenski/RevisorAI-manual/wiki/Loginhjaelp). Ved fortsatte problemer kan du skrive til support@revisorai.dk med skærmens besked og tidspunktet. Hold personlige bekræftelses- og opsætningslinks ude af fejlmeldingen.
+- Har du modtaget loginlinket, men kommer ikke ind, følg [loginhjælpen](https://github.com/tobenski/RevisorAI-manual/wiki/Loginhjælp). Ved fortsatte problemer kan du skrive til support@revisorai.dk med skærmens besked og tidspunktet. Hold personlige bekræftelses- og opsætningslinks ude af fejlmeldingen.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

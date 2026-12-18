@@ -10,7 +10,7 @@ Som firmaadministrator bestemmer du, hvem der har adgang til firmaets RevisorAI,
 4. Vælg roller. Alle er **Medarbejder**. Sæt flueben ved **teamleder**, **underskrivende revisor** eller **Firmaadministrator**, hvis medarbejderen også skal have den rolle. Se hvad rollerne må i [ordlisten](https://github.com/tobenski/RevisorAI-manual/wiki/Ordliste#roller).
 5. Lad **Status** stå på **Aktiv**, og vælg knappen **Tilknyt medarbejder** nederst.
 
-Medarbejderen kan nu logge ind med firmaets link og sin Microsoft-arbejdskonto. Send gerne linket til [loginhjælpen](https://github.com/tobenski/RevisorAI-manual/wiki/Loginhjaelp) med.
+Medarbejderen kan nu logge ind med firmaets link og sin Microsoft-arbejdskonto. Send gerne linket til [loginhjælpen](https://github.com/tobenski/RevisorAI-manual/wiki/Loginhjælp) med.
 
 ## Ret roller eller fjern adgang
 
