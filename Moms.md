@@ -33,14 +33,10 @@ Den næste momsperiode oprettes først, når den foregående er afsluttet. Er en
 
 Hvis alle fire trin er fast fravalgt, afsluttes den første efterfølgende periode også automatisk. Derefter oprettes der ikke flere momsperioder for kunden. Vælg **Gør relevant fra næste periode** ved et trin for at starte dem igen.
 
-## Afstemning, kvitteringer og kundebesked
-
-På arbejdssiden fra **Min dag** kan du dokumentere grundlaget under **Momsafstemning og kundeleverance**. Vælg arbejdsdeling, skæringsdato og væsentlighedsgrænse. **SELV** bruges, når kunden både bogfører og indberetter. Vælg selv **Ikke relevant** på de trin, der udgår ifølge aftalen. En aftalt opfølgning på en kommentar vises på **Min dag**, indtil du registrerer resultatet.
-
-Her kan du bl.a. angive modtagelsesdato og reference, sammenholde rubrikker og bogførte saldi med faktiske kvitteringer og knytte den afstemte balanceversion til perioden. Brug **Klargør kundebesked**, kontrollér betalingsoplysninger og bilag, send beskeden via den aftalte kanal og vælg **Registrér afsendelse**. Ved efterangivelser kan du dokumentere den nye kvittering og reguleringens bogføringsdato.
+## Ældre opgaver og nyt materiale
 
 På ældre opgaver finder du de oprindelige noter og registreringer i **Historik**. Arbejdstrinene kan vise datoer fra den tidligere momsafstemning. Fra første ændring i den nye tjekliste registrerer du selv de efterfølgende trin. Hvis alle fire trin allerede var dokumenteret på en åben periode, kan du vælge **Afslut periode**.
 
-Har en ældre opgave allerede status **Til godkendelse**, kan den eksisterende rapport færdigbehandles på arbejdssiden. Ved nyt materiale til en afsluttet momsperiode kan du vælge **Opret opfølgningsopgave** og **Hent oprindelig momsafstemning** for at dokumentere rettelsen.
+Har en ældre opgave allerede status **Til godkendelse**, kan den eksisterende rapport færdigbehandles under **Arbejdstrin**. Ved nyt materiale til en afsluttet momsperiode kan du vælge **Opret opfølgningsopgave**.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

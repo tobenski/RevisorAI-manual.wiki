@@ -21,7 +21,7 @@ Klik på en opgave for at åbne opgavepanelet, hvor du registrerer arbejdet. Se 
 Her står det, som en kollega venter på, at du tager stilling til:
 
 - **Rapporter til din godkendelse**: opgaver, der står **Til godkendelse**, og som du skal godkende.
-- **Tilbudte overdragelser**: opgaver, en kollega har tilbudt dig. Åbn opgaven og vælg **Acceptér overdragelse** eller **Afvis overdragelse**.
+- **Tilbudte overdragelser**: opgaver, en kollega har tilbudt dig. Åbn opgaven, og vælg **Acceptér overdragelse** eller **Afvis overdragelse** på **Stamdata**.
 - **Opfølgning på dine afsluttede opgaver**: en opfølgningsopgave, som en kollega har oprettet på en opgave, du har afsluttet, fx fordi der er kommet nyt materiale.
 
 ## Officielle frister og dagens prioritering

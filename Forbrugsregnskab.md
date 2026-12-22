@@ -12,20 +12,16 @@ På et udført trin kan du vælge **Gem dato** eller **Genåbn trin**. Vælg **I
 
 Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave**. Skal opgaven godkendes af en kollega, fx fordi du ikke selv må afslutte denne type opgave, skifter status i stedet til **Til godkendelse**. Kollegaen gennemgår registreringerne og vælger **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
 
-## Supplerende oplysninger på arbejdssiden
-
-Fra **Stamdata** kan du vælge **Åbn opgavens arbejdsside**. Her kan du gemme supplerende oplysninger og dokumentation. Det er frivilligt: du kan registrere trinene og lukke opgaven uden at bruge arbejdssiden.
-
 ## Aftal periode og frist
 
-Aktivér forbrugsregnskabet under andelsboligforeningens **Stamdata → Opgaveaftaler**. På et manuelt årsforløb kan du vælge forbrugsopgørelsen under **Årsaftaler og generalforsamling**. Ved balancedag 31. december foreslås april året efter. Kontrollér perioden og den særskilte interne frist på opgaven. En aftale om budget er et selvstændigt valg.
+Aktivér forbrugsregnskabet under andelsboligforeningens **Stamdata → Opgaveaftaler**. På et manuelt årsforløb kan du vælge forbrugsopgørelsen under **Foreningens årsaftaler og generalforsamling** på årsopgavens **Stamdata**. Ved balancedag 31. december foreslås april året efter. Kontrollér perioden og den særskilte interne frist på opgaven. En aftale om budget er et selvstændigt valg.
 
 ## Følg opgørelsen fra aflæsning til aflevering
 
 1. Brug **Arbejdstrin** til firmaets aftalte leverancer, fx indhent måleraflæsninger, kontrollér leverandøropgørelser og dokumentér fordelingen. Har firmaet en fælles skabelon, kan den ansvarlige eller en teamleder anvende den på en ubehandlet opgave. Typen har sin egen kompetence og kan have egne firmainstrukser.
-2. Udfør beregningen i det aftalte arbejdspapir. Under **Arbejdspapirer og fund** angiver du referencer, version, kontrolresultat og begrundelse. Hvis en aflæsning mangler, så registrér hvem du afventer og opdatér resttiden. Brug **Stamdata** til periodens note og den faste note.
-3. Kontrollér at den afleverede opgørelse dækker den rigtige forening og periode, og henvis til den endelige version i dokumentationen. Du kan genfinde forbrugsopgaven og dens log via kundens historik.
+2. Udfør beregningen i det aftalte arbejdspapir. Hvis en aflæsning mangler, så registrér hvem du afventer og opdatér resttiden. Brug **Stamdata** til periodens note og den faste note.
+3. Kontrollér at den afleverede opgørelse dækker den rigtige forening og periode, og markér afleveringen under **Arbejdstrin**. Du kan genfinde forbrugsopgaven og dens log via kundens historik.
 
-På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

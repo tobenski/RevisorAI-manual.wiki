@@ -14,6 +14,6 @@ Opgaven med den tidligste frist står øverst. Har en opgave både en intern og 
 
 Søgning og filtre virker også under **Rediger fordeling**. Har du ændret en intern frist eller en ansvarlig og vil beholde ændringen, kan du afbryde filterskiftet og vælge **Gem ændringer**, før du søger videre.
 
-Klik på en opgave for at åbne opgavepanelet. Hvordan du registrerer arbejdet, afhænger af opgavetypen. Se vejledningen til [den enkelte opgavetype](https://github.com/tobenski/RevisorAI-manual/wiki#opgavetyper). Ord som **Trinoversigt** og **Ikke relevant** er forklaret i [ordlisten](https://github.com/tobenski/RevisorAI-manual/wiki/Ordliste).
+Klik på en opgave for at åbne opgavepanelet. Opgavepanelet ser ens ud, uanset hvor du åbner det: fra **Min dag**, **Opgaver**, **Løbende**, **Kontoroverblik**, **Dagsplan** eller kundekortet. Det åbner på **Stamdata**. Øverst på alle faner står kunde, periode og status, og et klik på kunden åbner kundekortet. Trinene registrerer du på **Arbejdstrin**, og loggen står på **Historik**. Acontofakturering har kun **Stamdata** og **Historik**. Bilag og arbejdspapirer gemmer du i kundens mappe i SharePoint og i regnskabsprogrammet. Hvordan du registrerer arbejdet, afhænger af opgavetypen. Se vejledningen til [den enkelte opgavetype](https://github.com/tobenski/RevisorAI-manual/wiki#opgavetyper). Ord som **Trinoversigt** og **Ikke relevant** er forklaret i [ordlisten](https://github.com/tobenski/RevisorAI-manual/wiki/Ordliste).
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

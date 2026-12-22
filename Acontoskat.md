@@ -12,20 +12,14 @@ På et udført trin kan du vælge **Gem dato** eller **Genåbn trin**. Vælg **I
 
 Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave**. Skal opgaven godkendes af en kollega, fx fordi du ikke selv må afslutte denne type opgave, skifter status i stedet til **Til godkendelse**. Kollegaen gennemgår registreringerne og vælger **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
 
-## Supplerende oplysninger på arbejdssiden
-
-Fra **Stamdata** kan du vælge **Åbn opgavens arbejdsside**. Her kan du gemme supplerende oplysninger og dokumentation. Det er frivilligt: du kan registrere trinene og lukke opgaven uden at bruge arbejdssiden.
+## Hvornår opgaven oprettes
 
 Kundens koncernrolle bestemmer, om der oprettes en rateopgave. For et selskab med rollen **Ikke i koncern** eller **Administrationsselskab i koncern** oprettes rateopgaven, så snart kundetypen er gemt. Den venter ikke på firmaets godkendelse i Creditro, men en afvist kunde får ingen opgave. Den første opgave er den næste rate, hvis frist ikke er overskredet. Oprettes kunden fx i december, er det marts året efter. Marts og november er særskilte forekomster. Når den ene afsluttes, følger næste rate, også ved årsskifte. Opgaven findes på kundekortets fane **Aktive opgaver** og i **Opgaver**, også før tidligste start.
 
-## Beregn og dokumentér raten
+## Vurdér raten
 
-1. Under **Vurdering af acontoskat** registrerer du de ordinære rater for marts og november, tidligere frivillige beløb, årets forventede skat, grundlag og begrundelse. Gennemgå forskellen og angiv det frivillige beløb, du foreslår.
-2. Et forslag på nul giver **Intet behov**. Ved et positivt forslag viser opgaven **Afventer svar**. Registrér kundens svar, dato og enten afslag eller accepteret beløb.
-3. Ved accept registrerer du den faktiske indberetning med dato, beløb og kvitteringsreference. Beløbet skal svare til kundens accept. Send derefter betalingsoplysninger til kunden og gem afsendelsens dato og reference. Beskeder, indberetning og betaling håndteres ad firmaets sædvanlige kanaler.
+Beregn raten i firmaets arbejdspapir. Er der ikke behov for en frivillig indbetaling, markerer du **Rate vurderet** og vælger **Ikke relevant** på de øvrige ratetrin. Siger kunden ja, markerer du trinnene, når svaret, indberetningen og betalingsoplysningerne er på plads. Beskeder, indberetning og betaling håndteres ad firmaets sædvanlige kanaler. **Ikke relevant** gælder også de kommende rater, så brug **Gør relevant igen**, når en senere rate skal indberettes.
 
-Vurderingen er afklaret ved **Intet behov**, ved afslag eller når betalingsoplysningerne er registreret efter en accepteret indberetning.
-
-På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

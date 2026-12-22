@@ -20,7 +20,7 @@ Vælg **Udført** ud for et trin i panelet eller direkte i opgavelistens **Trino
 
 ## Afslutning og historik
 
-Når det sidste åbne trin er udført, afsluttes opgaven automatisk, hvis du selv må afslutte denne type opgave. Skal den godkendes af en kollega, skifter den i stedet til **Til godkendelse**. Åbn **Gennemgå rapporten til godkendelse** under **Arbejdstrin**. Når den berettigede kollega vælger **Godkend rapport og afslut**, afsluttes opgaven, og den næste i rækken oprettes, hvis opgaven gentages.
+Når det sidste åbne trin er udført, afsluttes opgaven automatisk, hvis du selv må afslutte denne type opgave. Skal den godkendes af en kollega, skifter den i stedet til **Til godkendelse**. Rapporten står på fanen **Arbejdstrin**. Når den berettigede kollega vælger **Godkend rapport og afslut**, afsluttes opgaven, og den næste i rækken oprettes, hvis opgaven gentages.
 
 Under **Historik** kan du se, hvem der ændrede opgaven og hvornår, herunder rettelser til stamdata, trinflytninger, udførelse og godkendelse. Her kan du også læse tidligere opgavenoter. En afsluttet opgave kan genfindes under **Kunder → Historik**.
 

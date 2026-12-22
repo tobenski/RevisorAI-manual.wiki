@@ -24,6 +24,6 @@ Når du retter en instruks, gemmes den som en ny version med **Gem ny version**.
 
 ## Instrukserne på opgaven
 
-Instrukser, der gælder opgavens type og kunde, vises under **Faglige instrukser** på opgavens arbejdsside. Er der både en firmainstruks og en kundeinstruks om samme emne, og siger de noget forskelligt, så registrér hvilken fremgangsmåde du valgte og hvorfor. Du kan sætte flueben i **Gem afgørelsen som kundeinstruks til senere brug**, så næste periode får den med.
+Instrukser, der gælder opgavens type og kunde, vises under **Faglige instrukser** på opgavens fane **Arbejdstrin**. Er der både en firmainstruks og en kundeinstruks om samme emne, og siger de noget forskelligt, så registrér hvilken fremgangsmåde du valgte og hvorfor. Du kan sætte flueben i **Gem afgørelsen som kundeinstruks til senere brug**, så næste periode får den med.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

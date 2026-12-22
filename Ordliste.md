@@ -30,7 +30,6 @@ Her er de ord, der går igen i RevisorAI og i vejledningerne, forklaret kort.
 | **Supplerende trin** | Ekstra trin, som er lagt på netop denne kunde. De står før **Faktureret**. |
 | **Note for denne periode** | En note, der kun står på denne periode. |
 | **Fast note til kommende perioder** | En note, der følger med til de næste perioder af samme opgave. |
-| **Arbejdsside** | En side med plads til mere dokumentation, fx afstemninger, arbejdspapirer og godkendelser. Den åbnes fra opgavens **Stamdata** eller fra **Min dag**. Det er frivilligt at bruge den. |
 | **Historik** | Hvem der har ændret eller registreret hvad og hvornår. Opgaven og kundekortet har hver deres historik. |
 
 ## Status

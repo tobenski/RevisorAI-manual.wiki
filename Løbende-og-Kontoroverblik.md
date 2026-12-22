@@ -1,6 +1,6 @@
 # Løbende og Kontoroverblik
 
-Begge sider findes i venstremenuen og kan bruges af alle medarbejdere. De viser de samme opgaver som **Opgaver**. Du registrerer stadig trinene i opgavepanelet.
+Begge sider findes i venstremenuen og kan bruges af alle medarbejdere. De viser de samme opgaver som **Opgaver**. Du registrerer stadig trinene i opgavepanelet, som ser ud på samme måde som under **Opgaver**.
 
 ## Løbende
 
