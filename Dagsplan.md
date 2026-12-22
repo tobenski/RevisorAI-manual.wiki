@@ -18,7 +18,13 @@ Når du venter på en kunde eller en kollega, gemmer du ventestatus og en kort b
 
 Under **Mulig aflastning** kan den ansvarlige tilbyde en opgave til en kollega, der har tid. Den faste medarbejder på kunden foreslås først. Derefter kommer kolleger, der tidligere har lavet samme type opgave for kunden. Kollegaen accepterer på **Min dag**.
 
-Kan ingen kollega overtage, kan den ansvarlige vælge **Godkend ny intern frist**. Åbn opgaven for at se den tidligere dato, den nye dato og den officielle frist.
+## Godkend eller afvis en ny intern frist
+
+Når ingen kollega kan overtage, viser **Foreslåede interne frister** kunden, opgaven, perioden, den nuværende og den foreslåede interne frist, den officielle frist og grunden til forslaget.
+
+Den foreslåede dato er den dag, hvor opgaven bliver færdig med din nuværende plan. Vælg **Godkend ny intern frist** for at flytte fristen, eller **Afvis forslag** for at beholde den. Et afvist forslag kommer først igen, hvis opgavens interne frist ændres. Den officielle frist ændres ikke.
+
+Er firmaet registreret lukket i en periode, regner dagsplanen ikke med arbejdstid i perioden, og det står over listen. En teamleder eller administrator kan rette perioden under **Administration → Firmaets lukkedage**. Listen viser 10 forslag pr. side.
 
 ## Tag din kalender med i planen
 
