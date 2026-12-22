@@ -4,7 +4,7 @@ Brug opgaven til at registrere kundens aftalte fakturering og bekræfte, at klad
 
 ## Aftale og datoer
 
-Under kundens **Stamdata → Opgaveaftaler** vælger du månedlig, kvartalsvis eller halvårlig acontofakturering. Blyanten ved **Frekvens** på opgaven fører til valget på kunden. Er opgaven oprettet manuelt, bruges den gentagelse, du valgte ved oprettelsen. Første arbejdsdag i faktureringsmåneden er tidligste start. Den interne standardfrist ligger syv kalenderdage senere. Kapacitetsplanen regner med ti minutters arbejde pr. faktureringsmåned.
+Under kundens **Stamdata → Opgaveaftaler** vælger du månedlig, kvartalsvis, halvårlig eller årlig acontofakturering. I **Første faktureringsmåned** kan du vælge, hvornår den næste opgave skal ligge. Er feltet tomt, begynder faktureringen i den aktuelle måned. En opgave, der allerede er åben, flytter du på opgaven under **Ret opgaveperiode**. Blyanten ved **Frekvens** på opgaven fører til valget på kunden. Er opgaven oprettet manuelt, bruges den gentagelse, du valgte ved oprettelsen. Første arbejdsdag i faktureringsmåneden er tidligste start. Den interne standardfrist ligger syv kalenderdage senere. Kapacitetsplanen regner med ti minutters arbejde pr. faktureringsmåned.
 
 ## Registrér aftalen og fakturakladden
 

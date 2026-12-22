@@ -12,6 +12,18 @@ Vælg **Kunder** i venstremenuen, og klik på kunden for at åbne kundekortet. E
 
 På fanen **Stamdata** åbner linket **Dokumenter** kundens egen mappe i SharePoint i en ny fane. Findes mappen ikke endnu, opretter RevisorAI den automatisk første gang, du klikker. For en kunde, som firmaet har afvist, oprettes ingen mappe. Mappen hedder kundenummer og navn, fx *472 - Svendsens El A-S*. Tegn, som SharePoint ikke tillader i mappenavne, fx `/`, bliver erstattet med en bindestreg, og et punktum til sidst udelades. Kundens navn i RevisorAI bevares, som det er skrevet.
 
+## Registrér solcelleanlæg og årets produktion
+
+Alle medarbejdere i firmaet kan registrere anlægget. En kunde med kundetypen **Solcellekunde** har fanen **Solcelleanlæg** på kundekortet. Har en privatperson eller en personlig virksomhed et anlæg, vælger du **Registrér solcelleanlæg** nederst på fanen **Stamdata**. Fanen vises derefter fast på kunden.
+
+1. Udfyld **Tilslutningsår** og **Anlægsstørrelse (kW)**, hvis du kender dem.
+2. Skriv årets aflæsning i **Årets produktion**. Tidligere år står nedenfor og kan rettes.
+3. Vælg **Gem solcelleanlæg**.
+
+Har ejeren både et anlæg og andre opgaver hos jer, er anlægget sin egen kunde. Skriv ejerens kundenummer i **Hovedkunde (kundenummer)**. Så står der et link til hovedkunden øverst på solcellekunden og et link til solcellekunden øverst på hovedkunden.
+
+Et tomt felt betyder, at produktionen ikke er oplyst. Skriv 0, hvis anlægget ikke har produceret. Under **Historik** kan du se, hvem der har ændret et tal, og hvad det var før. Mange kunder på én gang kan du indlæse under **Administration → Import → Kunder**.
+
 ## Kundeopstart
 
 Fanen **Kundeopstart** på kundekortet viser de punkter, firmaet skal have på plads, før og mens arbejdet for en ny kunde begynder. Alle medarbejdere i firmaet kan registrere punkterne.
