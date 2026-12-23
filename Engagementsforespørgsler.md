@@ -18,6 +18,6 @@ Ved revision eller udvidet gennemgang kan årsopgaven oprette en særskilt opgav
 
 Hvis erklæringstypen ændres, kan tidligere bankarbejde genfindes i historikken.
 
-Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Resttiden falder af sig selv, når du krydser arbejdstrin af. Retter du den i hånden, gælder dit tal. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

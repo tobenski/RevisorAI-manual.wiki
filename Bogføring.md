@@ -14,7 +14,7 @@ Under **Kunder → Stamdata → Opgaveaftaler → Løbende bogføring** vælger 
 
 For **Uge 49 - 2026** viser opgaven mandag den 7. december som tidligste start og tirsdag den 8. december som intern frist. Året 2026 har start den 4. januar 2027 og intern frist den 1. februar.
 
-På **Stamdata** ser du den opgaveansvarlige, estimatet, status og resttid. Blyanten ved **Frekvens** åbner kundeaftalen. Er opgaven oprettet manuelt, kommer frekvensen fra oprettelsen. Den ansvarlige eller en teamleder kan bruge blyanten ved **Forventet tidsforbrug** og gemme timer og minutter. Indtil arbejdet går i gang, er resttiden den samme som det forventede tidsforbrug. Under arbejdet kan du rette resttiden under **Arbejdstrin** i **Status, ventetid og resttid**.
+På **Stamdata** ser du den opgaveansvarlige, estimatet, status og resttid. Blyanten ved **Frekvens** åbner kundeaftalen. Er opgaven oprettet manuelt, kommer frekvensen fra oprettelsen. Den ansvarlige eller en teamleder kan bruge blyanten ved **Forventet tidsforbrug** og gemme timer og minutter. Indtil arbejdet går i gang, er resttiden den samme som det forventede tidsforbrug. Når du krydser arbejdstrin af, falder resttiden. Materiale modtaget tæller 5 %, Bogført 50 %, Afstemt 40 % og Faktureret 5 %. Du kan rette resttiden i hånden under **Arbejdstrin** i **Status, ventetid og resttid**.
 
 Brug blyanten ved **Intern frist** og vælg **Gem intern frist**. Nye perioder bruger samme antal kalenderdage efter periodeslut, dog tidligst startdatoen. På en manuelt oprettet opgave uden periodeslut regnes afstanden fra startdatoen. Allerede oprettede perioder beholder deres frist. Brug **Ret opgaveperiode** på en opgave fra kundens aftale, hvis selve perioden er forkert, og der endnu ikke er registreret arbejde på perioden.
 

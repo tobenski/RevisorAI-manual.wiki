@@ -20,6 +20,6 @@ Kundens koncernrolle bestemmer, om der oprettes en rateopgave. For et selskab me
 
 Beregn raten i firmaets arbejdspapir. Er der ikke behov for en frivillig indbetaling, markerer du **Rate vurderet** og vælger **Ikke relevant** på de øvrige ratetrin. Siger kunden ja, markerer du trinnene, når svaret, indberetningen og betalingsoplysningerne er på plads. Beskeder, indberetning og betaling håndteres ad firmaets sædvanlige kanaler. **Ikke relevant** gælder også de kommende rater, så brug **Gør relevant igen**, når en senere rate skal indberettes.
 
-Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Resttiden falder af sig selv, når du krydser arbejdstrin af. Retter du den i hånden, gælder dit tal. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

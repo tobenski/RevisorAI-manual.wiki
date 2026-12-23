@@ -1,6 +1,6 @@
 # Arbejdstid og fravær
 
-Din arbejdstid og dit fravær bestemmer, hvor meget tid dagsplanen og kapacitetsplanen regner med, at du har. Mangler din arbejdsuge, regner planen med nul timer.
+Din arbejdstid og dit fravær bestemmer, hvor meget tid dagsplanen og kapacitetsplanen regner med, at du har. Har du ikke en arbejdsuge, bruges firmaets standarduge. Er der heller ingen standarduge, regner planen med nul timer.
 
 ## Angiv din arbejdsuge
 
@@ -27,6 +27,10 @@ Brug **Rediger** eller **Fjern** ud for et fravær for at ændre det.
 ## Teamledere: kollegers arbejdstid
 
 Som teamleder kan du rette kollegers arbejdstid og fravær under **Administration → Arbejdstid og fravær**. Vælg medarbejderen, og vælg **Vis plan**. Du kan også klikke på en medarbejders navn i [kapacitetsplanen](https://github.com/tobenski/RevisorAI-manual/wiki/Overblik).
+
+### Firmaets standarduge
+
+Øverst på **Administration → Arbejdstid og fravær** står **Firmaets standarduge**, når du ikke har valgt en medarbejder. Vælg **Rediger uge**, angiv den normale arbejdstid, og vælg **Gem arbejdsuge**. Den gælder for alle uden egen arbejdsuge og indtil den dag, medarbejderens egen uge begynder. Fjern fluebenet ved alle arbejdsdage for at holde op med at bruge den.
 
 Dage, hvor hele firmaet holder lukket, angives én gang under [Firmaets lukkedage](https://github.com/tobenski/RevisorAI-manual/wiki/Administration#firmaets-lukkedage). Danske helligdage trækkes automatisk fra.
 

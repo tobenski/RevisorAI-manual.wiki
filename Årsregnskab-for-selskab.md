@@ -45,7 +45,7 @@ Kapacitetsplanen medregner også tidsestimatet for kommende regnskabsår, mens d
 
 ## Status, overdragelse og opfølgning
 
-Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**. En ældre afslutningsrapport med status **Til godkendelse** kan færdigbehandles under **Arbejdstrin**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Resttiden falder af sig selv, når du krydser arbejdstrin af. Retter du den i hånden, gælder dit tal. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**. En ældre afslutningsrapport med status **Til godkendelse** kan færdigbehandles under **Arbejdstrin**.
 
 Kommer der nyt materiale efter lukning, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**. En opfølgningsopgave af typen årsregnskab har ingen tjekliste. Den lukkes med en afslutningsrapport under **Arbejdstrin**. Registrér først vurderingen under **Ny godkendelse af ændringer** samt teamlederens og kundens godkendelse under **Eksterne godkendelser**.
 

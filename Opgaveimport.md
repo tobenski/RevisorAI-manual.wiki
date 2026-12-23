@@ -24,7 +24,7 @@ Kundenummer, opgavetype og periode skal være kendt for hver række. Periode kan
 | Ansvarlig | En aktiv medarbejders initialer, arbejdsmail eller entydige navn. Ved ny oprettelse bruges kundens faste medarbejder, når feltet er tomt. Ved genimport bevares opgavens ansvarlige, medmindre du angiver og godkender en ændring. |
 | Periodeslutning og tidligste startdato | Datoer skrives som ÅÅÅÅ-MM-DD. For et afsluttet tidsrum foreslås dagen efter periodeslutningen som startdato. Ved en fri periodetekst kan du tilknytte en dato. |
 | Intern og officiel frist | Importen anvender pilotens fristregler for moms, bogføring og selskabsregnskab, når oplysningerne er tilstrækkelige. Tilknyt ellers en frist eller angiv den som fælles værdi. Kontrollér begge datoer under **Se felter**. |
-| Forventede minutter og gentagelse | Uden en værdi foreslås 30 minutter og *Enkeltstående*. Du kan tilknytte minutter og fx *Månedlig*, *Kvartalsvis* eller *Årlig* fra filen. |
+| Forventede minutter og gentagelse | Uden en værdi foreslås standardtiden 30 minutter, som erstattes af opgavetypens eller kundens tid under **Administration → Opgaver → Tidsforbrug**, og *Enkeltstående*. Du kan tilknytte minutter og fx *Månedlig*, *Kvartalsvis* eller *Årlig* fra filen. |
 
 ## Godkend og kontrollér
 

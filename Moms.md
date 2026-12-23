@@ -4,7 +4,7 @@
 
 ## Planlæg momsperioden
 
-På **Stamdata** ser du kundenummer og navn, opgaveansvarlig, frekvens, periode, tidligste start, intern og officiel frist, forventet tidsforbrug, status og resttid. For en opgave fra kundeaftalen åbner blyanten ved **Frekvens** feltet **Momsperiode** på kundekortet. Er opgaven oprettet manuelt, ser du den gentagelse, der blev valgt ved oprettelsen.
+På **Stamdata** ser du kundenummer og navn, opgaveansvarlig, frekvens, periode, tidligste start, intern og officiel frist, forventet tidsforbrug, status og resttid. Resttiden falder, når du krydser arbejdstrin af. Materiale modtaget tæller 5 %, Moms afstemt 75 %, Moms indberettet / tal overdraget 15 % og Faktureret 5 %. For en opgave fra kundeaftalen åbner blyanten ved **Frekvens** feltet **Momsperiode** på kundekortet. Er opgaven oprettet manuelt, ser du den gentagelse, der blev valgt ved oprettelsen.
 
 Den opgaveansvarlige eller en teamleder kan bruge blyanten ved **Forventet tidsforbrug** til at rette timer og minutter. Brug blyanten ved **Intern frist** til at vælge firmaets arbejdsfrist. Den officielle momsfrist vises særskilt. Når du kender den officielle frist, kan du også udfylde **Kalenderdage før officiel frist** og vælge **Gem afstand til officiel frist**. På en momsaftale følger kommende perioder den gemte afstand til den officielle frist. På en manuelt oprettet opgave regnes afstanden i stedet fra periodens slutning, eller fra startdatoen hvis periodeslutningen mangler. Den interne frist kan tidligst ligge på den nye startdato.
 

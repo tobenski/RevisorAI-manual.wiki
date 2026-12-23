@@ -22,6 +22,6 @@ Aktivér forbrugsregnskabet under andelsboligforeningens **Stamdata → Opgaveaf
 2. Udfør beregningen i det aftalte arbejdspapir. Hvis en aflæsning mangler, så registrér hvem du afventer og opdatér resttiden. Brug **Stamdata** til periodens note og den faste note.
 3. Kontrollér at den afleverede opgørelse dækker den rigtige forening og periode, og markér afleveringen under **Arbejdstrin**. Du kan genfinde forbrugsopgaven og dens log via kundens historik.
 
-Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Resttiden falder af sig selv, når du krydser arbejdstrin af. Retter du den i hånden, gælder dit tal. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

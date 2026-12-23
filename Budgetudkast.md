@@ -22,6 +22,6 @@ Aktivér budget under andelsboligforeningens **Stamdata → Opgaveaftaler**. Bud
 2. Udarbejd budgettet i firmaets arbejdspapir. Skriv de vigtigste forudsætninger i periodens note på **Stamdata**, fx en aftalt prisstigning. Ved manglende input kan du angive, hvem du afventer, og ajourføre resttiden.
 3. Markér afleveringen under **Arbejdstrin**. Skriv i noten, hvis noget skal følges op før generalforsamlingen. Den afsluttede budgetopgave kan genfindes særskilt fra årsregnskabet.
 
-Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Resttiden falder af sig selv, når du krydser arbejdstrin af. Retter du den i hånden, gælder dit tal. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)

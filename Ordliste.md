@@ -15,7 +15,7 @@ Her er de ord, der går igen i RevisorAI og i vejledningerne, forklaret kort.
 | **Intern frist** | Firmaets egen frist for at blive færdig. Den kan rettes. |
 | **Officiel frist** | Myndighedens frist, fx Skattestyrelsens momsfrist eller Erhvervsstyrelsens frist for årsrapporten. |
 | **Forventet tidsforbrug** | Hvor lang tid opgaven forventes at tage. Bruges i dagsplanen og kapacitetsplanen. |
-| **Resttid** | Hvor meget tid der er tilbage på en opgave, der er i gang. |
+| **Resttid** | Hvor meget tid der er tilbage på en opgave. Den falder, når arbejdstrin krydses af. |
 
 ## Opgavepanelet
 

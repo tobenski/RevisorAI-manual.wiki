@@ -18,7 +18,7 @@ Brug typen til en person, hvor firmaets aftale alene omfatter selvangivelsen, fx
 
 ## Status, overdragelse og opfølgning
 
-Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Resttiden falder af sig selv, når du krydser arbejdstrin af. Retter du den i hånden, gælder dit tal. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 En opfølgningsopgave af typen selvangivelse har ingen tjekliste. Den lukkes med en afslutningsrapport under **Arbejdstrin**, når du har gemt vurderingen under **Ny godkendelse af ændringer** og registreret de godkendelser, du har markeret.
 

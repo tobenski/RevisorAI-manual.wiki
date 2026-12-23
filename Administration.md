@@ -11,7 +11,7 @@ Vælg **Administration** i venstremenuen. Hvilke faner du ser, afhænger af din 
 | **Kundeopstart** | Firmaadministratorer | Registrér kundeopstarten for eksisterende kunder på én gang. Se [Kundekort](https://github.com/tobenski/RevisorAI-manual/wiki/Kundekort#eksisterende-kunder-registrér-kundeopstarten-for-alle-på-én-gang). |
 | **Firmaets lukkedage** | Teamledere og firmaadministratorer | Dage, hvor hele firmaet holder lukket. Se nedenfor. |
 | **Arbejdstid og fravær** | Teamledere | Kollegers arbejdsuge og fravær. Se [Arbejdstid og fravær](https://github.com/tobenski/RevisorAI-manual/wiki/Arbejdstid-og-fravær). |
-| **Opgaver** | Teamledere, underskrivende revisorer og firmaadministratorer | Fælles opgaveskabeloner, og hvem der selv må afslutte hvilke opgavetyper. Se nedenfor. |
+| **Opgaver** | Teamledere, underskrivende revisorer og firmaadministratorer | Fælles opgaveskabeloner, og hvem der selv må afslutte hvilke opgavetyper, og tidsforbrug pr. opgavetype. Se nedenfor. |
 | **Persondatasager** | Firmaadministratorer | Anmodninger om indsigt eller sletning. Se [Persondatasager](https://github.com/tobenski/RevisorAI-manual/wiki/Persondatasager). |
 
 ## Stamdata
@@ -40,6 +40,10 @@ Teamledere og underskrivende revisorer kan oprette og rette skabeloner:
 2. Under **Planlægning** angiver du **Forventet tid (minutter)**, **Gentagelse** og eventuelt **Intern frist før officiel frist (dage)**.
 3. Under **Arbejdstrin og godkendelse** skriver du de faste arbejdstrin, ét pr. linje. Sæt flueben i **En anden medarbejder skal godkende**, hvis opgaven altid skal godkendes af en kollega.
 4. Vælg **Gem skabelon**.
+
+### Tidsforbrug pr. opgavetype
+
+Teamledere kan under fanen **Tidsforbrug** angive, hvor lang tid hver opgavetype normalt tager, og hvordan tiden fordeles på arbejdstrinene. De kan også give en kunde sin egen tid og sin egen fordeling på arbejdstrinene. Se [Angiv tid pr. opgavetype](https://github.com/tobenski/RevisorAI-manual/wiki/Overblik#angiv-tid-pr-opgavetype).
 
 ### Opgavetyper pr. medarbejder
 
